@@ -1,0 +1,11 @@
+# 화학연 허브 전용 — 엔트리 파일 옆 설정이 저장소 루트(KITECH 허브 다크 테마)보다 우선한다(Community Cloud 문서).
+[theme]
+base = "light"
+primaryColor = "#00756F"
+backgroundColor = "#F4F7F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E1E25"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
