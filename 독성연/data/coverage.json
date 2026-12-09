@@ -1,0 +1,5617 @@
+{
+ "meta": {
+  "generated": "2026-12-10 08:38",
+  "processed": 116,
+  "total": 116,
+  "api_calls": 0,
+  "method": "네이버 뉴스 검색 API · 게시일 -14~+60일 · 자동 판정(확정만 집계)"
+ },
+ "releases": {
+  "23042": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소, 사업화 유망기술 45건 공개…기업 기술이전 확대",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://www.kukinews.com/article/view/kuk202611160191",
+     "score": 0.7789
+    },
+    {
+     "title": "국가독성과학연구소, 사업화 유망기술 45건 공개",
+     "media": "브릿지경제",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://www.viva100.com/article/20261116501288",
+     "score": 0.7604
+    },
+    {
+     "title": "독성연, 사업화 유망기술 45건 공개…산업계 활용 확대",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/001/0016443482?sid=102",
+     "score": 0.7585
+    },
+    {
+     "title": "독성과학연구소, 사업화 유망기술 45건 공개…동물실험 대체기술 19건",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/008/0005441621?sid=101",
+     "score": 0.7357
+    },
+    {
+     "title": "AI 병리 판독부터 동물실험 대체까지…바이오 유망기술 45건 공개",
+     "media": "CWN뉴스",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://www.cwn.kr/news/articleView.html?idxno=61843",
+     "score": 0.7344
+    },
+    {
+     "title": "[사이언스게시판] 우주항공청, '한국형 시스템엔지니어링 핸드북 현장 ...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/584/0000040175?sid=105",
+     "score": 0.7095
+    },
+    {
+     "title": "독성연, 바이오 유망기술 45건 푼다…17일 서울서 사업화 설명회",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/119/0003155522?sid=105",
+     "score": 0.6965
+    },
+    {
+     "title": "“동물실험 대신 인공장기” 신약 효능 검증…KIT, 유망기술 45건 공개",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/016/0002723815?sid=105",
+     "score": 0.6922
+    },
+    {
+     "title": "간 오가노이드 등 독성·바이오 유망 사업화 기술 ‘한 자리에’",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/029/0003059356?sid=105",
+     "score": 0.6698
+    },
+    {
+     "title": "\"독성연 첨단 기술 써보세요\"···유망기술 45건 공개",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-11-16",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=113883",
+     "score": 0.6695
+    },
+    {
+     "title": "\"로봇, 현장 도입 박차\" 피지컬AI 밸리 만들고 신기술 사업화 [AI 인사이...",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-11-16",
+     "url": "https://n.news.naver.com/mnews/article/014/0005605044?sid=105",
+     "score": 0.6393
+    }
+   ],
+   "review": 3,
+   "n_articles": 11,
+   "n_media": 11,
+   "first": "2026-11-16"
+  },
+  "23040": {
+   "articles": [
+    {
+     "title": "독성연, 혈청 환경서 항체 검출하는 나노바이오센서 개발",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=920200",
+     "score": 0.9307
+    },
+    {
+     "title": "韓 연구진, ‘초고감도 나노센서’ 개발…에이즈 바이러스 항체도 잡아...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-11-11",
+     "url": "https://n.news.naver.com/mnews/article/016/0002722108?sid=105",
+     "score": 0.9183
+    },
+    {
+     "title": "독성연, 다양한 항체 검출 나노바이오센서 플랫폼 개발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "https://n.news.naver.com/mnews/article/001/0016435184?sid=101",
+     "score": 0.8667
+    },
+    {
+     "title": "\"혈액 속 항체도 찾아낸다\"···독성연, 나노바이오센서 개발",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-11-11",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=113831",
+     "score": 0.8652
+    },
+    {
+     "title": "혈청 속 항체도 잡아낸다···국가독성과학연구소, 나노센서 개발",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2491323",
+     "score": 0.8527
+    },
+    {
+     "title": "“혈청서 항체 찾는다”…독성연·아주대 공동연구로 나노바이오센서 ...",
+     "media": "경기일보",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "https://n.news.naver.com/mnews/article/666/0000131595?sid=101",
+     "score": 0.7989
+    },
+    {
+     "title": "피 한 방울로 바이러스 진단…KIT, 고이온 혈청서 작동하는 바이오센서...",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2026-11-11",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2240055",
+     "score": 0.7745
+    },
+    {
+     "title": "혈청 속 항체까지 잡아내는 차세대 나노바이오센서",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "https://n.news.naver.com/mnews/article/584/0000040097?sid=105",
+     "score": 0.7624
+    },
+    {
+     "title": "‘혈청에서 항체 찾아낸다’…KIT, 나노센서 한계 극복 ‘센서’ 개발[...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-11-11",
+     "url": "https://www.kukinews.com/article/view/kuk202611110093",
+     "score": 0.7616
+    },
+    {
+     "title": "혈청 속 항체도 검출…나노바이오센서 플랫폼 나왔다 [헬스LAB]",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-11-12",
+     "url": "https://n.news.naver.com/mnews/article/014/0005603027?sid=105",
+     "score": 0.918
+    }
+   ],
+   "review": 6,
+   "n_articles": 10,
+   "n_media": 10,
+   "first": "2026-11-11"
+  },
+  "23039": {
+   "articles": [
+    {
+     "title": "“신약 찾고 항체 설계까지”…AI발 바이오산업 미래 엿본다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-11-10",
+     "url": "https://n.news.naver.com/mnews/article/016/0002721405?sid=105",
+     "score": 0.74
+    },
+    {
+     "title": "AI 신약개발부터 제조까지···바이오 혁신기업 한자리에",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2026-11-10",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2490597",
+     "score": 0.7088
+    },
+    {
+     "title": "AI·바이오 혁신기술 대거 공개…초격차 스타트업 ‘총출동’",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2026-11-10",
+     "url": "https://n.news.naver.com/mnews/article/029/0003058315?sid=105",
+     "score": 0.7075
+    },
+    {
+     "title": "[사이언스게시판] 과기정통부, 'K-문샷 정책 세미나' 개최 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-11-10",
+     "url": "https://n.news.naver.com/mnews/article/584/0000040088?sid=105",
+     "score": 0.6561
+    },
+    {
+     "title": "중국이 노리는 바이오굴기, 中 VC가 분석한 '차이나 스피드'의 정체",
+     "media": "히트뉴스",
+     "grade": "미분류",
+     "date": "2026-11-13",
+     "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=80741",
+     "score": 0.6294
+    }
+   ],
+   "review": 1,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2026-11-10"
+  },
+  "23032": {
+   "articles": [
+    {
+     "title": "환경오염물질에 음주 겹치면→신장 ‘이중 타격’…KIT, 신장 독성 증가...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-11-04",
+     "url": "https://www.kukinews.com/article/view/kuk202611040051",
+     "score": 0.9708
+    },
+    {
+     "title": "\"PFAS에 음주 더해지면 신장 기능 저하 심화\"…동물실험서 확인",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-11-04",
+     "url": "https://n.news.naver.com/mnews/article/584/0000039996?sid=105",
+     "score": 0.9591
+    },
+    {
+     "title": "환경오염물질에 음주 더해지면 신장 기능 저하 더 심화한다",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-11-04",
+     "url": "https://n.news.naver.com/mnews/article/001/0016420750?sid=102",
+     "score": 0.8628
+    },
+    {
+     "title": "'과불화옥탄산과 알코올' 동시 노출되면...신장기능 망가져",
+     "media": "뉴스;트리(주)",
+     "grade": "미분류",
+     "date": "2026-11-04",
+     "url": "https://www.newstree.kr/newsView/ntr202611040014",
+     "score": 0.831
+    },
+    {
+     "title": "“술과 환경오염물질의 위험한 만남”…신장 독성 확 커진다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-11-04",
+     "url": "https://n.news.naver.com/mnews/article/016/0002718595?sid=105",
+     "score": 0.8078
+    },
+    {
+     "title": "\"종이컵에 술 마시면 위험할까?\"… '이 성분', 술과 만나면 신장 손상 위...",
+     "media": "하이닥",
+     "grade": "미분류",
+     "date": "2026-11-06",
+     "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=69736",
+     "score": 0.615
+    },
+    {
+     "title": "“종이컵에 소주 따라 마시면 안 되겠네”… ‘영원한 화학물질’ 탓 신...",
+     "media": "헬스조선",
+     "grade": "미분류",
+     "date": "2026-11-09",
+     "url": "https://n.news.naver.com/mnews/article/346/0000118625?sid=004",
+     "score": 0.7297
+    }
+   ],
+   "review": 0,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2026-11-04"
+  },
+  "23030": {
+   "articles": [
+    {
+     "title": "실험실에 '식물 생태계' 구현…차세대 생태독성평가 기술 개발",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-10-28",
+     "url": "https://n.news.naver.com/mnews/article/584/0000039893?sid=105",
+     "score": 0.88
+    },
+    {
+     "title": "실험실에 생태계 '통째로'···독성연, 新 독성평가 기술 개발",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-10-28",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=113667",
+     "score": 0.8548
+    },
+    {
+     "title": "‘식물들이 함께 살면 오염에 더 강하다’…KIT, 생태독성평가 새 기술...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-10-28",
+     "url": "https://www.kukinews.com/article/view/kuk202610280042",
+     "score": 0.8379
+    },
+    {
+     "title": "KIT, 455개체 식물군집 실험실서 재현…화학물질 생태독성 정밀 평가",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-10-28",
+     "url": "https://n.news.naver.com/mnews/article/003/0014285418?sid=102",
+     "score": 0.8359
+    },
+    {
+     "title": "실험실에 '작은 생태계' 조성…식물 군집 변화 한눈에",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-10-28",
+     "url": "https://n.news.naver.com/mnews/article/001/0016405403?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "“식물 455개체가 한곳에”…환경오염 피해 측정 ‘미니 생태계’ 구축",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-10-28",
+     "url": "https://n.news.naver.com/mnews/article/016/0002715709?sid=105",
+     "score": 0.7042
+    },
+    {
+     "title": "독성연, 화학물질 생태독성평가 기술 개발...실제 식물 군집 재현",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-10-28",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=917337",
+     "score": 0.6134
+    }
+   ],
+   "review": 0,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2026-10-28"
+  },
+  "23023": {
+   "articles": [
+    {
+     "title": "“K-바이오 기술 日시장 뚫는다”…KIT, 해외진출·투자유치 총력",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-10-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002706475?sid=105",
+     "score": 0.6954
+    },
+    {
+     "title": "‘K-바이오 일본에 알린다’… KIT, ‘바이오 재팬’ 참가",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-10-07",
+     "url": "https://www.kukinews.com/article/view/kuk202610070097",
+     "score": 0.62
+    }
+   ],
+   "review": 4,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2026-10-07"
+  },
+  "23022": {
+   "articles": [
+    {
+     "title": "[쿠키과학] ‘디젤엔진 미세입자, 폐 면역체계에 악영향’… KIT, 동물실...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "https://www.kukinews.com/article/view/kuk202610060053",
+     "score": 0.9066
+    },
+    {
+     "title": "\"디젤 미세입자 반복 노출 시 폐 면역체계에 영향 미친다\"",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/079/0004196073?sid=102",
+     "score": 0.9
+    },
+    {
+     "title": "디젤엔진 배출 미세입자, 반복 노출 시 폐 면역체계에 영향",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/001/0016360448?sid=102",
+     "score": 0.9
+    },
+    {
+     "title": "디젤 미세입자 반복 노출…폐에 과민성 폐렴과 비슷한 변화",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/119/0003139818?sid=105",
+     "score": 0.88
+    },
+    {
+     "title": "“디젤 미세먼지, 반복 노출” 이 정도 일줄은…‘과민성 폐렴’ 유사 ...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/016/0002705997?sid=105",
+     "score": 0.88
+    },
+    {
+     "title": "독성연, '디젤 미세먼지'와 과민성 폐렴 유사 반응 연관성 확인",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/030/0003472784?sid=105",
+     "score": 0.88
+    },
+    {
+     "title": "매일 들이마신 디젤 미세입자…14일 뒤 폐에서 나타난 ‘이상 신호’ 봤...",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/009/0005744819?sid=103",
+     "score": 0.8024
+    },
+    {
+     "title": "디젤엔진 미세입자, 과민성 폐렴 유사 반응 일으킨다",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "https://n.news.naver.com/mnews/article/584/0000039573?sid=105",
+     "score": 0.7833
+    },
+    {
+     "title": "디젤 미세입자 반복 노출했더니...과민성 폐렴 유사 반응 확인",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-10-06",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=913182",
+     "score": 0.657
+    },
+    {
+     "title": "디젤 엔진 미세입자 반복 노출되면… '과민성 폐렴' 닮은 면역 이상 발...",
+     "media": "하이닥",
+     "grade": "미분류",
+     "date": "2026-10-07",
+     "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=68473",
+     "score": 0.8125
+    }
+   ],
+   "review": 0,
+   "n_articles": 10,
+   "n_media": 10,
+   "first": "2026-10-06"
+  },
+  "23016": {
+   "articles": [
+    {
+     "title": "독성연, 유전독성 평가 자동화 속도···獨 메타시스템즈와 협력",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-09-30",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=113358",
+     "score": 0.8
+    },
+    {
+     "title": "“현미경 보던 독성검사도 AI 시대”…KIT, 유전독성 평가 자동화 나선...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-09-30",
+     "url": "https://n.news.naver.com/mnews/article/016/0002703751?sid=105",
+     "score": 0.78
+    }
+   ],
+   "review": 0,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2026-09-30"
+  },
+  "23014": {
+   "articles": [
+    {
+     "title": "PFAS 대체물질 PFBS, 전립선 세포마다 반응 달랐다",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-09-16",
+     "url": "https://n.news.naver.com/mnews/article/119/0003133216?sid=105",
+     "score": 0.7783
+    },
+    {
+     "title": "[쿠키과학] ‘방수용 화학물질, 전립선 세포 기능 바꿨다’… 독성연, ...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-09-16",
+     "url": "https://www.kukinews.com/article/view/kuk202609160067",
+     "score": 0.6797
+    },
+    {
+     "title": "독성연, 대체 PFAS도 전립선 세포별 영향 달라",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-09-17",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=910173",
+     "score": 0.7134
+    }
+   ],
+   "review": 2,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2026-09-16"
+  },
+  "23013": {
+   "articles": [
+    {
+     "title": "“K-바이오, 중동시장 진출 교두보 뚫는다”",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-09-15",
+     "url": "https://n.news.naver.com/mnews/article/016/0002697446?sid=105",
+     "score": 0.8
+    }
+   ],
+   "review": 2,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2026-09-15"
+  },
+  "23010": {
+   "articles": [
+    {
+     "title": "“서로 다른 다중전극칩 동시 측정”…韓 연구진, 표준 분석도구 개발",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/016/0002694766?sid=105",
+     "score": 0.96
+    },
+    {
+     "title": "KIT \"제조사별 데이터 통합, 뇌 신경망 분석 표준화\"",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/003/0014179558?sid=102",
+     "score": 0.9221
+    },
+    {
+     "title": "뇌 신경망 데이터 통합 분석 도구 개발",
+     "media": "후생신보",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "http://www.whosaeng.com/173563",
+     "score": 0.8898
+    },
+    {
+     "title": "제각각인 신경세포 데이터 한 번에 분석한다…오픈소스 개발",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/119/0003130622?sid=105",
+     "score": 0.8561
+    },
+    {
+     "title": "제조사마다 다른 뇌 신경망 분석…통합 분석도구 나왔다",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/656/0000186336?sid=101",
+     "score": 0.8453
+    },
+    {
+     "title": "[쿠키과학] 뇌 신경신호 ‘하나의 잣대’로… KIT, 5개사 데이터 통합 분...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://www.kukinews.com/article/view/kuk202609090049",
+     "score": 0.7711
+    },
+    {
+     "title": "뇌 신경망 독성평가 표준화한다…독성연, 다중전극칩 데이터, 동일 기준...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/584/0000039264?sid=105",
+     "score": 0.7132
+    },
+    {
+     "title": "제조사 달라도 하나로 분석…독성연, 표준 분석 도구 개발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/001/0016299804?sid=102",
+     "score": 0.7099
+    },
+    {
+     "title": "﻿뇌(腦) 신경망 데이터 '통합 분석 도구' 개발",
+     "media": "데일리메디",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=940325",
+     "score": 0.7031
+    },
+    {
+     "title": "뇌세포 데이터'장비 장벽 허물었다'양산부산대병원 승부수",
+     "media": "한스경제",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=863456",
+     "score": 0.7004
+    },
+    {
+     "title": "장비 달라도 뇌세포 신호 '한 잣대'로…동물대체시험 신뢰도 높인다[과...",
+     "media": "아시아경제",
+     "grade": "인터넷",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/277/0005813848?sid=105",
+     "score": 0.6987
+    },
+    {
+     "title": "양산부산대병원 이현수 교수, 뇌 신경망 데이터 통합 분석 도구 공동 개...",
+     "media": "bokuennews.com",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "http://www.bokuennews.com/news/article.html?no=283963",
+     "score": 0.6696
+    },
+    {
+     "title": "[양산소식] 양산 착한가격업소 캐시백 최대 18% 外",
+     "media": "브릿지경제",
+     "grade": "미분류",
+     "date": "2026-09-09",
+     "url": "https://www.viva100.com/article/20260909500902",
+     "score": 0.5924
+    },
+    {
+     "title": "양산부산대병원 등 연구팀, 오픈소스 분석 도구 개발",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-09-09",
+     "url": "https://n.news.naver.com/mnews/article/003/0014178602?sid=102",
+     "score": 0.5855
+    },
+    {
+     "title": "뇌 신경망 데이터 통합분석 도구 개발",
+     "media": "부산일보",
+     "grade": "미분류",
+     "date": "2026-09-11",
+     "url": "https://n.news.naver.com/mnews/article/082/0001397907?sid=103",
+     "score": 0.766
+    }
+   ],
+   "review": 1,
+   "n_articles": 15,
+   "n_media": 14,
+   "first": "2026-09-09"
+  },
+  "23007": {
+   "articles": [
+    {
+     "title": "독성연, 타이어 유래 오염물질 여성 생식 영향 규명",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-09-02",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=907363",
+     "score": 0.98
+    },
+    {
+     "title": "[쿠키과학] 타이어 마모 오염물질, 임신 준비하는 자궁내막 세포 교란",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-09-02",
+     "url": "https://www.kukinews.com/article/view/kuk202609020059",
+     "score": 0.9056
+    },
+    {
+     "title": "“타이어 오염물질, 인체노출”…‘자궁내 환경’ 교란 위협↑",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-09-02",
+     "url": "https://n.news.naver.com/mnews/article/016/0002691902?sid=105",
+     "score": 0.8854
+    },
+    {
+     "title": "\"타이어 산화방지제가 '배아 착상' 방해한다?\"…자궁내막 탈락막화 악영...",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2026-09-02",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/103113",
+     "score": 0.8331
+    },
+    {
+     "title": "[사이언스게시판] 과기정통부, 제3회 특별성과 포상금제 수상자 발표 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-09-02",
+     "url": "https://n.news.naver.com/mnews/article/584/0000039167?sid=105",
+     "score": 0.6272
+    }
+   ],
+   "review": 2,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2026-09-02"
+  },
+  "23005": {
+   "articles": [
+    {
+     "title": "독성연, 바이오 스타트업 글로벌 사업화 지원",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-08-25",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=905718",
+     "score": 0.76
+    }
+   ],
+   "review": 0,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2026-08-25"
+  },
+  "23004": {
+   "articles": [
+    {
+     "title": "독성연, 미세·나노플라스틱 유해 영향 시작되는 '기준점' 마련",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "https://n.news.naver.com/mnews/article/079/0004180173?sid=102",
+     "score": 0.8671
+    },
+    {
+     "title": "40㎍ 정도의 미세·나노플라스틱만 폐에 흡수돼도 염증 유발",
+     "media": "뉴스;트리(주)",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "https://www.newstree.kr/newsView/ntr202608190011",
+     "score": 0.8288
+    },
+    {
+     "title": "공기 중 미세 플라스틱 유해용량 제시 '장기간 반복 노출시 폐염증'",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-08-19",
+     "url": "https://n.news.naver.com/mnews/article/014/0005563367?sid=105",
+     "score": 0.7964
+    },
+    {
+     "title": "독성硏, 미세·나노플라스틱의 폐 건강 유해기준 첫 제시",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/102595",
+     "score": 0.7767
+    },
+    {
+     "title": "미세·나노플라스틱, 폐에 유해 변화 나타나는 ‘기준점’ 나왔다",
+     "media": "세계일보",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "https://n.news.naver.com/mnews/article/022/0004152016?sid=105",
+     "score": 0.7716
+    },
+    {
+     "title": "[사이언스게시판] 콜롬비아 해군 여성장교, KIOST서 박사 취득 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "https://n.news.naver.com/mnews/article/584/0000038974?sid=105",
+     "score": 0.7039
+    },
+    {
+     "title": "독성연, 나노플라스틱 '유해 영향' 기준점 찾았다",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-08-19",
+     "url": "https://n.news.naver.com/mnews/article/030/0003458730?sid=105",
+     "score": 0.6202
+    },
+    {
+     "title": "독성연, 미세·나노플라스틱 폐 독성 기준점 제시",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-08-19",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=904745",
+     "score": 0.5765
+    },
+    {
+     "title": "“미세-나노플라스틱 40㎍ 미만에도 폐 염증”",
+     "media": "동아일보",
+     "grade": "종합지",
+     "date": "2026-08-20",
+     "url": "https://n.news.naver.com/mnews/article/020/0003742084?sid=102",
+     "score": 0.8689
+    },
+    {
+     "title": "독성연구소, 미세·나노플라스틱 폐 독성 ‘기준점’ 40㎍ 미만",
+     "media": "대전MBC",
+     "grade": "미분류",
+     "date": "2026-08-20",
+     "url": "https://tjmbc.co.kr/NewsArticle/857624",
+     "score": 0.6798
+    }
+   ],
+   "review": 8,
+   "n_articles": 10,
+   "n_media": 10,
+   "first": "2026-08-19"
+  },
+  "23003": {
+   "articles": [
+    {
+     "title": "'미니 뇌'로 과불화화합물 대체물질 GenX 발달독성 규명",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-08-12",
+     "url": "https://n.news.naver.com/mnews/article/079/0004177813?sid=102",
+     "score": 0.9722
+    },
+    {
+     "title": "독성연, '미니 뇌'로 PFAS 대체물질 발달신경독성 규명",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-08-12",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=903803",
+     "score": 0.8907
+    },
+    {
+     "title": "“안전한줄만 알았는데” 과불화합물 대체물질…뇌 성장 억제 가능성 높...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-08-12",
+     "url": "https://n.news.naver.com/mnews/article/016/0002682920?sid=105",
+     "score": 0.8857
+    },
+    {
+     "title": "PFAS 대체물질 'GenX' 뇌 발달 억제 확인…미니 뇌 크기 최대 35% 감소",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2026-08-12",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/102299",
+     "score": 0.8749
+    },
+    {
+     "title": "독성연, PFAS 대체물질 독성 규명...'뇌 성장 및 신경망 형성 저해 가능...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-08-12",
+     "url": "https://n.news.naver.com/mnews/article/030/0003456677?sid=105",
+     "score": 0.8566
+    },
+    {
+     "title": "독성과학硏, 안전하다고 믿던 'GenX' 뇌에 악영향 가능성 확인",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-08-12",
+     "url": "https://n.news.naver.com/mnews/article/003/0014123700?sid=102",
+     "score": 0.7744
+    },
+    {
+     "title": "[쿠키과학] 안전한 대체물질 ‘GenX’의 두 얼굴… 뇌 오가노이드 성장...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-08-12",
+     "url": "https://www.kukinews.com/article/view/kuk202608120035",
+     "score": 0.7541
+    },
+    {
+     "title": "세포사멸 차이 없는데 ‘미니 뇌’ 최대 35% 작아졌다",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-08-12",
+     "url": "https://n.news.naver.com/mnews/article/119/0003121012?sid=105",
+     "score": 0.6231
+    }
+   ],
+   "review": 4,
+   "n_articles": 8,
+   "n_media": 8,
+   "first": "2026-08-12"
+  },
+  "22998": {
+   "articles": [
+    {
+     "title": "KIT·치앙마이대·나레수안대, 비임상 안전성 평가 협약 체결",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-08-04",
+     "url": "https://n.news.naver.com/mnews/article/079/0004175136?sid=102",
+     "score": 0.78
+    },
+    {
+     "title": "독성연, 태국 치앙마이대 등 2곳과 비임상 안전성평가 협력 협약",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-08-04",
+     "url": "https://n.news.naver.com/mnews/article/001/0016232935?sid=102",
+     "score": 0.7582
+    }
+   ],
+   "review": 3,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2026-08-04"
+  },
+  "22996": {
+   "articles": [
+    {
+     "title": "“심각한 부작용 없다” 차세대 대체 ‘과불화화합물’…인체 독성위험...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-07-27",
+     "url": "https://n.news.naver.com/mnews/article/016/0002675682?sid=105",
+     "score": 0.98
+    },
+    {
+     "title": "'PFAS 대체 신물질' 얼마나 안전한가...독성연, 장기 독성 첫 검증",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-07-27",
+     "url": "https://n.news.naver.com/mnews/article/030/0003451246?sid=105",
+     "score": 0.957
+    },
+    {
+     "title": "‘영원한 화학물질’ 대체재 첫 장기검증…PFHpA 위해성 자료 확보",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2026-07-27",
+     "url": "https://n.news.naver.com/mnews/article/119/0003115176?sid=105",
+     "score": 0.8962
+    },
+    {
+     "title": "'영원한 화학물질' 대체재 장기 독성 첫 검증…\"중대 위해성 확인 안 돼...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-07-27",
+     "url": "https://n.news.naver.com/mnews/article/584/0000038654?sid=105",
+     "score": 0.8767
+    },
+    {
+     "title": "PFAS 대체물질 중대 독성 영향 없어…KIT, 동물실험서 첫 검증",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2026-07-27",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/101523",
+     "score": 0.838
+    },
+    {
+     "title": "[쿠키과학] KIT, 대체 PFAS 장기 노출 영향 분석… ‘인체 중대한 독성 ...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-07-27",
+     "url": "https://www.kukinews.com/article/view/kuk202607270132",
+     "score": 0.6227
+    }
+   ],
+   "review": 1,
+   "n_articles": 6,
+   "n_media": 6,
+   "first": "2026-07-27"
+  },
+  "22989": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소, 실험동물관리 25주년 성과 인정",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-07-21",
+     "url": "https://n.news.naver.com/mnews/article/014/0005550627?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "독성연, AAALAC 국제인증 25년 유지 공로 인정",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-07-21",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=899645",
+     "score": 0.7209
+    }
+   ],
+   "review": 1,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2026-07-21"
+  },
+  "22988": {
+   "articles": [
+    {
+     "title": "독성과학硏, 포스트-PBS 선제 대응…‘임무중심’ 연구소 재탄생",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-07-20",
+     "url": "https://n.news.naver.com/mnews/article/016/0002672449?sid=105",
+     "score": 0.76
+    },
+    {
+     "title": "독성연, '리빌딩' 돛 올렸다...포스트 PBS 선제 대응한다",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-07-20",
+     "url": "https://n.news.naver.com/mnews/article/030/0003449230?sid=105",
+     "score": 0.6782
+    },
+    {
+     "title": "독성연, '임무 중심형' 연구소로 재탄생…리빌딩 전략 마련",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-07-20",
+     "url": "https://n.news.naver.com/mnews/article/001/0016204144?sid=101",
+     "score": 0.641
+    }
+   ],
+   "review": 1,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2026-07-20"
+  },
+  "22986": {
+   "articles": [
+    {
+     "title": "\"코로나19 후유증 '브레인 포그' 원인 단서 찾았다\"",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/079/0004168554?sid=102",
+     "score": 1.0
+    },
+    {
+     "title": "코로나19 후유증 '피로·집중력 저하' 원인 설명해 줄 단서 찾았다",
+     "media": "TV조선",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/448/0000626984?sid=102",
+     "score": 1.0
+    },
+    {
+     "title": "국가독성연구소, 코로나19 후유증 '브레인 포그' 단서 발견",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/003/0014069270?sid=102",
+     "score": 0.9773
+    },
+    {
+     "title": "코로나19 후유증 '피로·집중력 저하' 원인 규명",
+     "media": "코리아헬스로그",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=58112",
+     "score": 0.96
+    },
+    {
+     "title": "[쿠키과학] 코로나19 후유증 ‘브레인 포그’ 원인 찾았다… KIT-화학연...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://www.kukinews.com/article/view/kuk202607150167",
+     "score": 0.9352
+    },
+    {
+     "title": "코로나 완치 이후 계속되는 피로와 수면 장애...뇌 속 신경 변화 가능성...",
+     "media": "ㅍㅍㅅㅅ PPSS",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=302219",
+     "score": 0.92
+    },
+    {
+     "title": "\"10명 중 1~3명 경험\" 코로나19 후유증 원인 규명",
+     "media": "아시아경제",
+     "grade": "인터넷",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/277/0005790327?sid=102",
+     "score": 0.9157
+    },
+    {
+     "title": "코로나 감염 이후 몇 달째 잠 안 오는 이유 찾았다",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/092/0002430582?sid=105",
+     "score": 0.9148
+    },
+    {
+     "title": "코로나19 후유증 '피로·집중력 저하' 원인 단서 찾았다",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-07-15",
+     "url": "https://n.news.naver.com/mnews/article/001/0016195583?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "독성연, 코로나19 감염 후 신경세포 기능 장기간 저하 확인",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-07-16",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=899234",
+     "score": 0.92
+    }
+   ],
+   "review": 3,
+   "n_articles": 10,
+   "n_media": 10,
+   "first": "2026-07-15"
+  },
+  "22984": {
+   "articles": [
+    {
+     "title": "독성과학硏, 동물실험 대체 시험법 발전방안 모색",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-07-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002670148?sid=105",
+     "score": 0.7523
+    },
+    {
+     "title": "독성연-환경과학원, 대체시험법 국제표준화 논의",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-07-14",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=898797",
+     "score": 0.7457
+    },
+    {
+     "title": "KIT·NIER, 제3회 공동 워크숍 개최...OECD 시험지침 개발과 규제과학 발...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-07-14",
+     "url": "https://n.news.naver.com/mnews/article/030/0003447554?sid=105",
+     "score": 0.6811
+    }
+   ],
+   "review": 0,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2026-07-14"
+  },
+  "22874": {
+   "articles": [
+    {
+     "title": "독성연, 설립 제24주년 기념행사...연구소 캐릭터 '도카' 소개",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/030/0003422858?sid=105",
+     "score": 0.7905
+    },
+    {
+     "title": "KIT, 설립 제24주년 및 기관명칭 변경 1년 기념행사 개최",
+     "media": "서울경제",
+     "grade": "경제지",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/011/0004615886?sid=102",
+     "score": 0.7
+    },
+    {
+     "title": "독성과학연구소, 기관명칭 변경 1년…설립 24주년 기념행사",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/079/0004141999?sid=102",
+     "score": 0.6678
+    },
+    {
+     "title": "독성과학연, “독성분야 AI·데이터 플랫폼 도약”…설립 24주년 기념식",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/029/0003024431?sid=105",
+     "score": 0.6169
+    },
+    {
+     "title": "'명칭 변경 1년' 독성연, 설립 제24주년 기념식…캐릭터도 공개",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/001/0016049784?sid=105",
+     "score": 0.5809
+    },
+    {
+     "title": "국가독성과학연구소 설립 24주년…AI 독성예측 플랫폼 구축",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-04-29",
+     "url": "https://n.news.naver.com/mnews/article/016/0002637243?sid=105",
+     "score": 0.563
+    }
+   ],
+   "review": 0,
+   "n_articles": 6,
+   "n_media": 6,
+   "first": "2026-04-29"
+  },
+  "22869": {
+   "articles": [
+    {
+     "title": "박준우 독성연 박사, 과학기술훈장 진보장 수상",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-04-23",
+     "url": "https://n.news.naver.com/mnews/article/030/0003420905?sid=105",
+     "score": 0.8647
+    },
+    {
+     "title": "KIT 박준우 박사, '과학기술훈장 진보장' 수상",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-04-23",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=885120",
+     "score": 0.8636
+    },
+    {
+     "title": "UST 교수 등 45명 '과학·정보통신의 날' 정부 포상 수상",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-04-23",
+     "url": "https://n.news.naver.com/mnews/article/079/0004140149?sid=102",
+     "score": 0.5834
+    },
+    {
+     "title": "국가연구소대학 UST, '과학·정보통신의 날' 정부포상 45명 수상",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-04-23",
+     "url": "https://n.news.naver.com/mnews/article/030/0003420883?sid=105",
+     "score": 0.5636
+    },
+    {
+     "title": "UST 교원 45명, '과학정보통신의 날' 훈장 등 정부 포상 수상",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-04-23",
+     "url": "https://n.news.naver.com/mnews/article/001/0016039073?sid=105",
+     "score": 0.5592
+    }
+   ],
+   "review": 4,
+   "n_articles": 5,
+   "n_media": 4,
+   "first": "2026-04-23"
+  },
+  "22863": {
+   "articles": [
+    {
+     "title": "국내 연구진·기업, 베트남 비임상 연구기반 구축 도우미",
+     "media": "서울경제",
+     "grade": "경제지",
+     "date": "2026-04-20",
+     "url": "https://n.news.naver.com/mnews/article/011/0004612402?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "베트남에 한국형 ‘비임상 연구시설’ 만든다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-04-20",
+     "url": "https://n.news.naver.com/mnews/article/016/0002632120?sid=105",
+     "score": 0.75
+    },
+    {
+     "title": "KIT·코아스템켐온·파마유니티상사, 베트남서 연구 협약",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-04-20",
+     "url": "https://n.news.naver.com/mnews/article/003/0013898051?sid=102",
+     "score": 0.6209
+    }
+   ],
+   "review": 0,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2026-04-20"
+  },
+  "22855": {
+   "articles": [
+    {
+     "title": "[쿠키과학] '초·분 단위로 뇌 독성 감지'… KIT, 뇌질환 치료제 효능 초...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-04-14",
+     "url": "https://www.kukinews.com/article/view/kuk202604140023",
+     "score": 0.7547
+    },
+    {
+     "title": "'뇌 속 신경염증 실시간 포착'…독성연, 플랫폼 개발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-04-14",
+     "url": "https://n.news.naver.com/mnews/article/001/0016020027?sid=101",
+     "score": 0.7451
+    },
+    {
+     "title": "독성연, 뇌 속 신경염증 초고속 판독 플랫폼 개발",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-04-14",
+     "url": "https://n.news.naver.com/mnews/article/079/0004136564?sid=105",
+     "score": 0.7219
+    },
+    {
+     "title": "신경염증, 순식간에 실시간 포착…치료제 효능도 확인",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2026-04-14",
+     "url": "https://n.news.naver.com/mnews/article/003/0013887192?sid=102",
+     "score": 0.7145
+    },
+    {
+     "title": "KIT, 초고속 신경염증 판독 플랫폼 개발...'ARC-3D'",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-04-14",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=883223",
+     "score": 0.6869
+    },
+    {
+     "title": "\"뇌 질환 치료제 효능·안전성 실시간 확인\" 독성연, 3D 플랫폼 개발",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-04-14",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=111482",
+     "score": 0.6537
+    },
+    {
+     "title": "2D 한계 넘었다…국내 연구진, 3D 뇌 모사 플랫폼 개발",
+     "media": "핀포인트뉴스",
+     "grade": "미분류",
+     "date": "2026-04-14",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=445330",
+     "score": 0.5659
+    },
+    {
+     "title": "신경독성·뇌 질환 치료제 효능 실시간 확인하는 3D 플랫폼 개발",
+     "media": "코리아헬스로그",
+     "grade": "미분류",
+     "date": "2026-04-15",
+     "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=56776",
+     "score": 0.6319
+    }
+   ],
+   "review": 1,
+   "n_articles": 8,
+   "n_media": 8,
+   "first": "2026-04-14"
+  },
+  "22854": {
+   "articles": [
+    {
+     "title": "독성연, AI·블록체인 융합 '살생물제 관리 기술개발 총괄'",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-04-13",
+     "url": "https://n.news.naver.com/mnews/article/001/0016017811?sid=105",
+     "score": 0.7977
+    },
+    {
+     "title": "KIT, AI·블록체인 융합 '살생물제 관리 기술개발' 총괄기관 선정",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-04-13",
+     "url": "https://n.news.naver.com/mnews/article/079/0004136014?sid=102",
+     "score": 0.76
+    },
+    {
+     "title": "블록체인 기반 살생물제 관리 '지능형 플랫폼' 구축",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-04-13",
+     "url": "https://n.news.naver.com/mnews/article/014/0005506776?sid=105",
+     "score": 0.7456
+    },
+    {
+     "title": "독성연, '블록체인 기반 살생물제 관리 플랫폼' 사업 주관기관 선정",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-04-13",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=882959",
+     "score": 0.6514
+    },
+    {
+     "title": "독성硏, 블록체인·AI로 살생물제 자동 제어…지능형 플랫폼 구축나서",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2026-04-13",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/97074",
+     "score": 0.6398
+    },
+    {
+     "title": "독성과학硏, ‘살생물제’ 관리 지능형 플랫폼 구축 착수",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-04-13",
+     "url": "https://n.news.naver.com/mnews/article/016/0002628714?sid=105",
+     "score": 0.6251
+    },
+    {
+     "title": "[사이언스게시판] 보이스피싱 차단 30일에서 3일로…과기정통부 적극행...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-04-13",
+     "url": "https://n.news.naver.com/mnews/article/584/0000037176?sid=105",
+     "score": 0.5803
+    },
+    {
+     "title": "독성연 '살생물제 관리 시스템 개발' 총괄기관 선정… 안전관리 플랫폼...",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2026-04-14",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20260413010003840",
+     "score": 0.7293
+    }
+   ],
+   "review": 1,
+   "n_articles": 8,
+   "n_media": 8,
+   "first": "2026-04-13"
+  },
+  "22844": {
+   "articles": [
+    {
+     "title": "독성연, 2026 초격차 스타트업 프로젝트 '시동'",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-04-06",
+     "url": "https://n.news.naver.com/mnews/article/030/0003414926?sid=105",
+     "score": 0.76
+    },
+    {
+     "title": "‘K-바이오’ 세계무대 도약…19개 초격차 창업기업, 나선다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-04-06",
+     "url": "https://n.news.naver.com/mnews/article/016/0002625400?sid=105",
+     "score": 0.74
+    },
+    {
+     "title": "\"mRNA·AI신약·인공혈액\" 독성연, 올해 주목할 K-바이오 선정",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2026-04-06",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=111394",
+     "score": 0.72
+    },
+    {
+     "title": "이산화탄소로 플라스틱 원료 만든다 外 [과학게시판]",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2026-04-06",
+     "url": "https://n.news.naver.com/mnews/article/031/0001020030?sid=105",
+     "score": 0.7
+    },
+    {
+     "title": "독성연, K-바이오 주역 19개사 최종 선정",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-04-06",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=881730",
+     "score": 0.68
+    }
+   ],
+   "review": 3,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2026-04-06"
+  },
+  "22841": {
+   "articles": [
+    {
+     "title": "KIT \"초격차 바이오, 유망창업기업 R&D·투자 특화 지원\"",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2026-04-01",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2413440",
+     "score": 0.68
+    },
+    {
+     "title": "독성연, 바이오 유망창업기업 R&D·투자 특화 지원 나선다",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-04-01",
+     "url": "https://n.news.naver.com/mnews/article/030/0003413566?sid=105",
+     "score": 0.6088
+    }
+   ],
+   "review": 18,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2026-04-01"
+  },
+  "22838": {
+   "articles": [
+    {
+     "title": "초강력 차세대 섬유 개발 外 [과학게시판]",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2026-03-26",
+     "url": "https://n.news.naver.com/mnews/article/031/0001017086?sid=105",
+     "score": 0.775
+    },
+    {
+     "title": "KIT-네덜란드 Toxys, 첨단신규시험법 기반 연구 협력 맞손",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-03-26",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=880150",
+     "score": 0.736
+    },
+    {
+     "title": "독성과학硏, 네덜란드와 ‘동물대체실험’ 공동연구 맞손",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-03-26",
+     "url": "https://n.news.naver.com/mnews/article/016/0002619739?sid=105",
+     "score": 0.7229
+    },
+    {
+     "title": "'비동물시험 기술 확보'… KIT, 네덜란드 Toxys와 협력",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-03-26",
+     "url": "https://www.kukinews.com/article/view/kuk202603260184",
+     "score": 0.6868
+    },
+    {
+     "title": "[사이언스게시판] 정부, 저궤도 위성통신망 확보 타당성 검토 TF 발족 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-03-26",
+     "url": "https://n.news.naver.com/mnews/article/584/0000036928?sid=105",
+     "score": 0.6151
+    }
+   ],
+   "review": 1,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2026-03-26"
+  },
+  "22813": {
+   "articles": [
+    {
+     "title": "KIT, 몽골과 공동연구·ODA 등 협력 강화나서",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/092/0002413179?sid=105",
+     "score": 1.0
+    },
+    {
+     "title": "독성연, 몽골 연구기관과 식품·환경 안전관리 협력 강화",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://www.kukinews.com/article/view/kuk202603060154",
+     "score": 0.9654
+    },
+    {
+     "title": "[사이언스게시판] KIT, 몽골과 손잡고 독성평가·식품·환경 통합 안전관...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/584/0000036653?sid=105",
+     "score": 0.9278
+    },
+    {
+     "title": "KIT, 몽골 SCVL·NRL과 '통합 안전관리 모델' 구축 추진",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2402266",
+     "score": 0.925
+    },
+    {
+     "title": "독성연, 몽골과 식품·환경 안전관리 MOU…통합 모델 구축 추진",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/001/0015942914?sid=102",
+     "score": 0.9074
+    },
+    {
+     "title": "KIT, 몽골 SCVL·NRL과 '통합 안전관리 모델' 구축",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=876500",
+     "score": 0.8883
+    },
+    {
+     "title": "독성연, 몽골 국가기관과 식품·환경 안전관리 MOU 체결",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/079/0004122007?sid=102",
+     "score": 0.8792
+    },
+    {
+     "title": "전 세계 슬럼가 찾아내는 AI 개발 外 [과학게시판]",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/031/0001011159?sid=105",
+     "score": 0.8127
+    },
+    {
+     "title": "독성과학硏, 몽골과 ‘식품·환경 안전관리 모델’ 구축 추진",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/016/0002609459?sid=105",
+     "score": 0.8026
+    },
+    {
+     "title": "KIT, 글로벌 식품·환경 안전관리 MOU 체결",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/014/0005487220?sid=105",
+     "score": 0.6685
+    },
+    {
+     "title": "KIT, 몽골 기관과 글로벌 식품·환경 안전관리 MOU 체결...'통합 안전관...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2026-03-06",
+     "url": "https://n.news.naver.com/mnews/article/030/0003405036?sid=105",
+     "score": 0.6675
+    },
+    {
+     "title": "독성과학연, 몽골 ‘식품·환경 안전 기술’ 전파",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2026-03-08",
+     "url": "https://n.news.naver.com/mnews/article/029/0003014435?sid=105",
+     "score": 0.9552
+    },
+    {
+     "title": "“식품독성 통합관리체계 구축”… KIT, 몽골서 업무협약 체결",
+     "media": "문화일보",
+     "grade": "미분류",
+     "date": "2026-03-10",
+     "url": "https://n.news.naver.com/mnews/article/021/0002775944?sid=101",
+     "score": 0.9746
+    }
+   ],
+   "review": 0,
+   "n_articles": 13,
+   "n_media": 13,
+   "first": "2026-03-06"
+  },
+  "22807": {
+   "articles": [
+    {
+     "title": "한·일 바이오, '글로벌 시장' 진출 맞손",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-02-27",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=875644",
+     "score": 0.8
+    },
+    {
+     "title": "한·日, 바이오 협력 '글로벌 시장' 정조준",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2026-02-27",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2399547",
+     "score": 0.7
+    },
+    {
+     "title": "[사이언스게시판] '우주항공 SOS 간담회' 첫 개최…기업 고충 해결 나서...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2026-02-27",
+     "url": "https://n.news.naver.com/mnews/article/584/0000036563?sid=105",
+     "score": 0.6206
+    },
+    {
+     "title": "韓·日 바이오기업, ‘글로벌 시장‘ 진출 힘 합친다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-03-02",
+     "url": "https://n.news.naver.com/mnews/article/016/0002606988?sid=105",
+     "score": 0.7837
+    },
+    {
+     "title": "독성과학硏, 벤처기업과 한·일 ‘바이오 협력행사’",
+     "media": "문화일보",
+     "grade": "미분류",
+     "date": "2026-03-03",
+     "url": "https://n.news.naver.com/mnews/article/021/0002774248?sid=101",
+     "score": 0.75
+    }
+   ],
+   "review": 2,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2026-02-27"
+  },
+  "22803": {
+   "articles": [
+    {
+     "title": "KIT, 글로벌 오픈이노베이션 공동연구·기술사업화 맞손",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2026-02-26",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=875375",
+     "score": 0.82
+    },
+    {
+     "title": "독성과학硏, 글로벌 오픈이노베이션 기술사업화 박차",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2026-02-26",
+     "url": "https://n.news.naver.com/mnews/article/016/0002605377?sid=105",
+     "score": 0.804
+    },
+    {
+     "title": "우울증 약 효과 늦는 이유 있었다 外 [과학게시판]",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2026-02-26",
+     "url": "https://n.news.naver.com/mnews/article/031/0001008712?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "독성연, 글로벌 오픈이노베이션 공동연구·기술사업화 MOU",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2026-02-26",
+     "url": "https://n.news.naver.com/mnews/article/001/0015926967?sid=105",
+     "score": 0.6545
+    }
+   ],
+   "review": 1,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2026-02-26"
+  },
+  "22766": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소, 2026 초격차 스타트업 프로젝트(DIPS) 신규기업 모...",
+     "media": "yakup.com",
+     "grade": "미분류",
+     "date": "2025-12-30",
+     "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=321226",
+     "score": 0.8
+    },
+    {
+     "title": "'초격차 스타트업 프로젝트' 2026년 바이오 신규기업 모집…KIT 주관",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-12-30",
+     "url": "https://n.news.naver.com/mnews/article/008/0005298451?sid=101",
+     "score": 0.8
+    },
+    {
+     "title": "KIT, 초격차 스타트업 프로젝트 신규 바이기업 모집",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-12-30",
+     "url": "https://www.kukinews.com/article/view/kuk202512300009",
+     "score": 0.78
+    },
+    {
+     "title": "[사이언스게시판] IRIS 성과보고회·개선 아이디어 공모전 개최 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-12-30",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035887?sid=105",
+     "score": 0.7091
+    },
+    {
+     "title": "국가독성과학연구소, DIPS 참가기업 17개 모집",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2025-12-30",
+     "url": "https://n.news.naver.com/mnews/article/092/0002404186?sid=105",
+     "score": 0.7065
+    },
+    {
+     "title": "국가독성과학연구소, ‘초격차 스타트업 프로젝트’ 신규기업 모집",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-12-30",
+     "url": "https://n.news.naver.com/mnews/article/016/0002578858?sid=105",
+     "score": 0.6824
+    }
+   ],
+   "review": 12,
+   "n_articles": 6,
+   "n_media": 6,
+   "first": "2025-12-30"
+  },
+  "22765": {
+   "articles": [
+    {
+     "title": "타이어 마모 물질, 심장 기능 교란 확인…미니 심장 모형 활용",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-12-29",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/91748",
+     "score": 0.94
+    },
+    {
+     "title": "독성연, 미니 심장 이용해 타이어 오염물질 독성 규명",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-12-29",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035867?sid=105",
+     "score": 0.9248
+    },
+    {
+     "title": "“타이어 화학물질” 인체노출, 이 정도 일줄은…심장조직 수축 억제",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-12-29",
+     "url": "https://n.news.naver.com/mnews/article/016/0002578439?sid=105",
+     "score": 0.92
+    },
+    {
+     "title": "타이어 미세입자, 심장 발달 억제…세포독성 규명",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-12-29",
+     "url": "https://n.news.naver.com/mnews/article/029/0003002026?sid=105",
+     "score": 0.8608
+    },
+    {
+     "title": "독성연, 인공 미니 심장으로 오염물질 독성 파악",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-12-29",
+     "url": "https://n.news.naver.com/mnews/article/030/0003384767?sid=105",
+     "score": 0.5556
+    }
+   ],
+   "review": 0,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-12-29"
+  },
+  "22763": {
+   "articles": [
+    {
+     "title": "독성연·화학연·한의학연, AI시대 연구데이터 협력 모색",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2025-12-15",
+     "url": "https://n.news.naver.com/mnews/article/656/0000159518?sid=101",
+     "score": 0.775
+    },
+    {
+     "title": "독성연·화학연·한의학연, 연구데이터 관리·활용 전략 컨퍼런스",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-12-15",
+     "url": "https://n.news.naver.com/mnews/article/079/0004096164?sid=102",
+     "score": 0.775
+    },
+    {
+     "title": "\"AI 시대 연구데이터 활용 방안?\" 독성연·화학연·한의학연, 공동컨퍼런...",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-12-15",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=110260",
+     "score": 0.773
+    },
+    {
+     "title": "[사이언스게시판] 과기정통부, 'K-문샷 대국민 공모전' 개최 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-12-15",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035718?sid=105",
+     "score": 0.6871
+    },
+    {
+     "title": "독성硏·화학硏·한의학硏… “AI기반 연구데이터 협력”",
+     "media": "문화일보",
+     "grade": "미분류",
+     "date": "2025-12-16",
+     "url": "https://n.news.naver.com/mnews/article/021/0002757378?sid=101",
+     "score": 0.7175
+    }
+   ],
+   "review": 6,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-12-15"
+  },
+  "22760": {
+   "articles": [
+    {
+     "title": "'줄기세포 치료제 연구플랫폼 구축'… KISTI-KIT '데이터 기반 국가 독성...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-11-24",
+     "url": "https://www.kukinews.com/article/view/kuk202511240191",
+     "score": 0.5658
+    },
+    {
+     "title": "KISTI-KIT, 데이터 기반 독성연구 혁신 '맞손'",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2025-11-24",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=392729",
+     "score": 0.5579
+    },
+    {
+     "title": "독성과학연구소, 중소 바이오기업 기술사업화 지원 박차",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-11-25",
+     "url": "https://n.news.naver.com/mnews/article/016/0002562832?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "[사이언스게시판] IBS-막스플랑크 공동 개최, '아트 인 사이언스' 10주년...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-11-25",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035461?sid=105",
+     "score": 0.7957
+    }
+   ],
+   "review": 8,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2025-11-24"
+  },
+  "22757": {
+   "articles": [
+    {
+     "title": "타이어 산화방지제 6-PPD, 세포 손상·수명 단축 유발",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-11-24",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035443?sid=105",
+     "score": 0.8294
+    },
+    {
+     "title": "“이정도 위험할줄은” 타이어 보호제 ‘6-PPD’⋯세포 손상 유발↑",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-11-24",
+     "url": "https://n.news.naver.com/mnews/article/016/0002562007?sid=105",
+     "score": 0.8253
+    },
+    {
+     "title": "타이어 산화방지제 '6-PPD' 생체기능 손상 위험 확인",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-11-24",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/89115",
+     "score": 0.7493
+    },
+    {
+     "title": "[쿠키과학] 타이어 방부제 6‑PPD, 수명 단축 세포 에너지 기능 손상",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-11-24",
+     "url": "https://www.kukinews.com/article/view/kuk202511240114",
+     "score": 0.6497
+    }
+   ],
+   "review": 0,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2025-11-24"
+  },
+  "22752": {
+   "articles": [
+    {
+     "title": "[사이언스게시판] 특허 강자' ETRI, 국제표준특허 1250건으로 우수기관상...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-11-04",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035167?sid=105",
+     "score": 0.6453
+    }
+   ],
+   "review": 0,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-11-04"
+  },
+  "22750": {
+   "articles": [
+    {
+     "title": "독성연, 3D 간·혈관·면역세포 공동 배양해 독성평가 성공",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-10-30",
+     "url": "https://n.news.naver.com/mnews/article/030/0003364684?sid=105",
+     "score": 1.0
+    },
+    {
+     "title": "독성연, 차세대 안정성 평가 플랫폼 제시…3D 세포배양 모델 활용",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-10-30",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2220844",
+     "score": 1.0
+    },
+    {
+     "title": "동물실험 대신 독성 평가하는 '3D 간-혈관-면역세포'",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-10-30",
+     "url": "https://n.news.naver.com/mnews/article/584/0000035091?sid=103",
+     "score": 0.9
+    },
+    {
+     "title": "[쿠키과학] KIT, '면역 매개 간독성 정량평가' 3D 인체모사 모델 개발",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-10-30",
+     "url": "https://www.kukinews.com/article/view/kuk202510300058",
+     "score": 0.5707
+    }
+   ],
+   "review": 0,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2025-10-30"
+  },
+  "22749": {
+   "articles": [
+    {
+     "title": "독성과학硏, AI 신약 개발 협업기반 구축",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-28",
+     "url": "https://n.news.naver.com/mnews/article/016/0002548623?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "독성연 29일 AI 신약 개발 포럼…글로벌 바이오 기관 참여",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-10-28",
+     "url": "https://n.news.naver.com/mnews/article/001/0015705204?sid=101",
+     "score": 0.7769
+    },
+    {
+     "title": "AI 신약 개발, ‘혁신’서 ‘협업’…독성연, ‘테크 콘퍼런스’ 개최",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-10-28",
+     "url": "https://n.news.naver.com/mnews/article/029/0002989844?sid=105",
+     "score": 0.7192
+    }
+   ],
+   "review": 11,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-10-28"
+  },
+  "22746": {
+   "articles": [
+    {
+     "title": "일회용품 미세플라스틱 천식 유사 증상 유발 첫 규명",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/014/0005422750?sid=105",
+     "score": 0.94
+    },
+    {
+     "title": "독성硏, 일회용품 미세플라스틱 호흡기 건강 위협",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/003/0013550802?sid=102",
+     "score": 0.9311
+    },
+    {
+     "title": "독성과학연구소 \"공기 중 PS 미세플라스틱 흡입시 천식 유사 증상 유발...",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2343182",
+     "score": 0.9279
+    },
+    {
+     "title": "“일회용 스티로폼 이정도일 줄은” 충격 결과…공기 중 노출, 천식 유...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/016/0002545629?sid=105",
+     "score": 0.8754
+    },
+    {
+     "title": "일회용품 쓰레기, 공기 중에 미세플라스틱으로 흩어져 건강 위협 [지금...",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/031/0000973996?sid=105",
+     "score": 0.7932
+    },
+    {
+     "title": "독성연, “일회용품 쓰레기, 공기 중 흩어져 호흡기 건강 위협”",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/030/0003361622?sid=105",
+     "score": 0.7877
+    },
+    {
+     "title": "일회용품 미세플라스틱, 공기중 흩어져 폐 손상 '첫 규명'",
+     "media": "SBS Biz",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/374/0000469890?sid=101",
+     "score": 0.7078
+    },
+    {
+     "title": "스티로폼 용기서 나온 미세플라스틱, 폐 손상 일으킨다",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/001/0015693200?sid=102",
+     "score": 0.6919
+    },
+    {
+     "title": "스티로폼 용기서 나온 미세플라스틱, 폐 손상 일으킨다",
+     "media": "SBS",
+     "grade": "인터넷",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/055/0001301722?sid=102",
+     "score": 0.6578
+    },
+    {
+     "title": "“스티로폼 배달 용기의 ‘역습’”…호흡기 노출되면 천식·폐손상 유...",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/029/0002988700?sid=105",
+     "score": 0.6528
+    },
+    {
+     "title": "스티로폼 미세플라스틱 흡입하면 '폐조직 손상' 유발",
+     "media": "뉴스;트리(주)",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://www.newstree.kr/newsView/ntr202510220017",
+     "score": 0.6514
+    },
+    {
+     "title": "\"스티로폼서 나오는 미세플라스틱, 폐 손상 유발한다\"",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/86726",
+     "score": 0.6349
+    },
+    {
+     "title": "[쿠키과학] 스티로폼 원료 미세플라스틱, 흡입 시 천식 유발한다",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://www.kukinews.com/article/view/kuk202510220111",
+     "score": 0.5943
+    },
+    {
+     "title": "배달음식 용기서 나온 미세 플라스틱, 천식과 폐 손상 유발",
+     "media": "세계일보",
+     "grade": "미분류",
+     "date": "2025-10-22",
+     "url": "https://n.news.naver.com/mnews/article/022/0004076916?sid=105",
+     "score": 0.5782
+    }
+   ],
+   "review": 3,
+   "n_articles": 14,
+   "n_media": 14,
+   "first": "2025-10-22"
+  },
+  "22745": {
+   "articles": [],
+   "review": 1,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22744": {
+   "articles": [
+    {
+     "title": "미세먼지·알레르기 물질 동시 흡입, 폐 면역 더 취약",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/86217",
+     "score": 0.9095
+    },
+    {
+     "title": "미세먼지와 알레르기 인자 동시 노출되면 '바이러스감염'에 더 취약해져",
+     "media": "코리아헬스로그",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=54126",
+     "score": 0.8872
+    },
+    {
+     "title": "미세먼지·집먼지진드기 동시 노출 시 ‘폐 면역’ 떨어뜨려",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-10-15",
+     "url": "https://n.news.naver.com/mnews/article/029/0002987273?sid=105",
+     "score": 0.8845
+    },
+    {
+     "title": "미세먼지와 알레르기, 함께 노출되면 폐 면역력 급격히 떨어져",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "https://n.news.naver.com/mnews/article/584/0000034846?sid=105",
+     "score": 0.8298
+    },
+    {
+     "title": "알레르기 원인 물질과 미세먼지 동시 마시자 폐 면역 약화",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "https://n.news.naver.com/mnews/article/001/0015679225?sid=102",
+     "score": 0.8177
+    },
+    {
+     "title": "[쿠키과학] '알레르기+미세먼지' 동시 노출… 바이러스 감염 위험 ↑",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "https://www.kukinews.com/article/view/kuk202510150047",
+     "score": 0.7869
+    },
+    {
+     "title": "미세먼지-알레르기 복합 노출, 폐 면역 체계 약화 확인",
+     "media": "스타데일리뉴스",
+     "grade": "미분류",
+     "date": "2025-10-15",
+     "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=504109",
+     "score": 0.6323
+    }
+   ],
+   "review": 3,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2025-10-15"
+  },
+  "22743": {
+   "articles": [
+    {
+     "title": "[BIO JAPAN 2025] 1000개 글로벌 기업 참여…K-바이오, CDMO 수주 '정조준...",
+     "media": "블로터",
+     "grade": "미분류",
+     "date": "2025-10-08",
+     "url": "https://n.news.naver.com/mnews/article/293/0000073361?sid=101",
+     "score": 0.5781
+    },
+    {
+     "title": "경북TP, BIO JAPAN 2025에서 ‘K-바이오 공동홍보관’ 운영",
+     "media": "CNB뉴스",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://www.cnbnews.com/news/article.html?no=754641",
+     "score": 0.6033
+    },
+    {
+     "title": "경북테크노파크, BIO JAPAN 2025에서 “K-바이오 공동홍보관” 운영",
+     "media": "(주) 서울경제티브이",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://www.sentv.co.kr/article/view/sentv202510130162",
+     "score": 0.5969
+    },
+    {
+     "title": "경북테크노파크, BIO JAPAN 2025 ‘K-바이오 공동홍보관’ 운영",
+     "media": "뉴데일리",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://tk.newdaily.co.kr/site/data/html/2025/10/13/2025101300462.html",
+     "score": 0.5959
+    },
+    {
+     "title": "경북테크노파크, BIO JAPAN 2025에서“K-바이오 공동홍보관”운영",
+     "media": "경상매일신문",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://www.ksmnews.co.kr/news/view.php?idx=568376",
+     "score": 0.5806
+    },
+    {
+     "title": "경북테크노파크, BIO JAPAN 2025서 'K-바이오 공동홍보관' 운영",
+     "media": "대경일보",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=517407",
+     "score": 0.5696
+    },
+    {
+     "title": "경북TP, 'BIO JAPAN 2025'서 'K-바이오 공동홍보관' 운영",
+     "media": "뉴스프리존",
+     "grade": "미분류",
+     "date": "2025-10-13",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=651347",
+     "score": 0.5559
+    },
+    {
+     "title": "'K-바이오 스타트업 글로벌 협력'… KIT, 일본서 'K-Startup@bio IR DAY' 개...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-10-14",
+     "url": "https://www.kukinews.com/article/view/kuk202510140182",
+     "score": 0.7457
+    },
+    {
+     "title": "K바이오, 日서 글로벌 진출 가능성 확인···'BIO Japan 2025'",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2025-10-14",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2339356",
+     "score": 0.7231
+    },
+    {
+     "title": "K-바이오 기업, BIO Japan 2025 행사서 경쟁력 입증",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-10-14",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/86146",
+     "score": 0.6825
+    },
+    {
+     "title": "‘K-바이오’, 日 무대서 글로벌 진출 가능성 입증",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002541391?sid=105",
+     "score": 0.6617
+    },
+    {
+     "title": "경북테크노파크, BIO JAPAN 2025에서 ‘K-바이오 공동홍보관’운영",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002541521?sid=102",
+     "score": 0.6015
+    }
+   ],
+   "review": 7,
+   "n_articles": 12,
+   "n_media": 11,
+   "first": "2025-10-08"
+  },
+  "22740": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소, 'BIO Japan 2025'서 공동홍보관 운영",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-10-01",
+     "url": "https://n.news.naver.com/mnews/article/079/0004072372?sid=102",
+     "score": 0.9
+    },
+    {
+     "title": "“혁신기술 무장” K-바이오스타트업…아시아시장 공략 ‘정조준’",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-01",
+     "url": "https://n.news.naver.com/mnews/article/016/0002537936?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "아시아 최대 '바이오재팬' 8일 개막…K바이오 저력 입증",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-10-07",
+     "url": "https://n.news.naver.com/mnews/article/030/0003357517?sid=102",
+     "score": 0.7388
+    },
+    {
+     "title": "삼성바이오·롯데바이오 총출동…‘K-바이오’ 아시아 최대 전시회서 존...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-10-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002539467?sid=101",
+     "score": 0.6917
+    },
+    {
+     "title": "바이오재팬 8일 개막…삼성·롯데 'K-바이오' 앞세운다",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-10-07",
+     "url": "https://n.news.naver.com/mnews/article/001/0015667430?sid=101",
+     "score": 0.6737
+    },
+    {
+     "title": "'바이오재팬' 개막 임박…삼성·롯데 'K-바이오' 위상 알린다",
+     "media": "뉴스웨이",
+     "grade": "미분류",
+     "date": "2025-10-07",
+     "url": "https://www.newsway.co.kr/news/view?ud=2025100714213856993",
+     "score": 0.6687
+    },
+    {
+     "title": "바이오재팬 내일 개막…삼성·롯데 등 'K-바이오' 출격",
+     "media": "연합뉴스TV",
+     "grade": "미분류",
+     "date": "2025-10-07",
+     "url": "https://n.news.naver.com/mnews/article/422/0000788733?sid=101",
+     "score": 0.6201
+    },
+    {
+     "title": "[현장]바이오 재팬 2025 개막…아시아 최대 규모 파트너링 각축전",
+     "media": "뉴스웨이",
+     "grade": "미분류",
+     "date": "2025-10-08",
+     "url": "https://www.newsway.co.kr/news/view?ud=2025100815342637476",
+     "score": 0.6158
+    }
+   ],
+   "review": 18,
+   "n_articles": 8,
+   "n_media": 6,
+   "first": "2025-10-01"
+  },
+  "22738": {
+   "articles": [
+    {
+     "title": "전북특구본부, 바이오 투자 자문단 공식 출범",
+     "media": "전북중앙",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1018283",
+     "score": 0.8377
+    },
+    {
+     "title": "전북특구본부, 전북 바이오 투자 자문단 발대식 개최",
+     "media": "전북도민일보",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "http://www.domin.co.kr/news/articleView.html?idxno=1530026",
+     "score": 0.784
+    },
+    {
+     "title": "전북특구본부, 전북 바이오 투자 자문단 공식 출범",
+     "media": "새전북신문",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "http://sjbnews.com/news/news.php?number=860652",
+     "score": 0.745
+    },
+    {
+     "title": "전북 바이오산업 성장 지원할 바이오 전문 투자자문단 출범",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "https://n.news.naver.com/mnews/article/001/0015644226?sid=105",
+     "score": 0.7
+    },
+    {
+     "title": "전북특구본부, '전북 바이오 투자 자문단' 발족…기업 발굴·투자 연계...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-09-23",
+     "url": "https://n.news.naver.com/mnews/article/030/0003353550?sid=102",
+     "score": 0.6476
+    },
+    {
+     "title": "[사이언스게시판] 과기정통부, 'AI와 함께 살아갈 세상' 책자 발간 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "https://n.news.naver.com/mnews/article/584/0000034573?sid=105",
+     "score": 0.6262
+    },
+    {
+     "title": "전북 바이오 투자자문단 출범…기업 발굴·투자 연결 본격화",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-09-23",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/84933",
+     "score": 0.621
+    }
+   ],
+   "review": 4,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2025-09-23"
+  },
+  "22729": {
+   "articles": [
+    {
+     "title": "K-바이오기업, ‘사우디’ 중동시장 공략 출사표",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-09-11",
+     "url": "https://n.news.naver.com/mnews/article/016/0002527695?sid=105",
+     "score": 0.74
+    },
+    {
+     "title": "[사이언스게시판] 국립광주과학관 '뇌과학 특별전' 높은 호응 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-09-11",
+     "url": "https://n.news.naver.com/mnews/article/584/0000034379?sid=105",
+     "score": 0.74
+    }
+   ],
+   "review": 0,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2025-09-11"
+  },
+  "22728": {
+   "articles": [
+    {
+     "title": "BPA 대체물질도 안전하지 않다? 비스페놀 TMC 도 독성확인",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2025-09-10",
+     "url": "https://n.news.naver.com/mnews/article/009/0005556053?sid=101",
+     "score": 0.935
+    },
+    {
+     "title": "독성연 \"BPA 대체물질에도 독성…예쁜꼬마선충 통해 규명\"",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-09-10",
+     "url": "https://n.news.naver.com/mnews/article/001/0015616286?sid=105",
+     "score": 0.8812
+    },
+    {
+     "title": "“안전 문제없다더니” 충격 결과…비스페놀 대체물질서도 ‘독성’ 검...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-09-10",
+     "url": "https://n.news.naver.com/mnews/article/016/0002527083?sid=105",
+     "score": 0.8638
+    },
+    {
+     "title": "독성연 \"BPA 대체물질에도 독성…예쁜꼬마선충 통해 규명\"",
+     "media": "TV조선",
+     "grade": "미분류",
+     "date": "2025-09-10",
+     "url": "https://n.news.naver.com/mnews/article/448/0000555912?sid=102",
+     "score": 0.8417
+    },
+    {
+     "title": "\"BPA 대체물질도 안전하지 않다\"…비스페놀 TMC 독성 확인",
+     "media": "메디컬투데이",
+     "grade": "미분류",
+     "date": "2025-09-10",
+     "url": "https://mdtoday.co.kr/news/view/1065599431151129",
+     "score": 0.8085
+    },
+    {
+     "title": "‘못 믿을 플라스틱 제조 화학물질’…비스페놀TMC에도 ‘독성’",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-09-10",
+     "url": "https://n.news.naver.com/mnews/article/029/0002981444?sid=105",
+     "score": 0.7971
+    },
+    {
+     "title": "젖병에 쓰이는 '비스페놀 TMC'에도 독성",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-09-10",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2218582",
+     "score": 0.7467
+    },
+    {
+     "title": "[쿠키과학] 일상 플라스틱용품 소재 '비스페놀TMC'에서 독성 확인",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-09-11",
+     "url": "https://www.kukinews.com/article/view/kuk202509110012",
+     "score": 0.7399
+    },
+    {
+     "title": "우리아이 젖병 어쩌나…환경호르몬 피하려 쓴 대체물질에도 ‘독성’",
+     "media": "농민신문",
+     "grade": "미분류",
+     "date": "2025-09-11",
+     "url": "https://n.news.naver.com/mnews/article/662/0000077574?sid=105",
+     "score": 0.6795
+    }
+   ],
+   "review": 3,
+   "n_articles": 9,
+   "n_media": 9,
+   "first": "2025-09-10"
+  },
+  "22727": {
+   "articles": [
+    {
+     "title": "일상 파고든 ‘마약’ 중독…과학기술로 치료해법 찾는다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-09-08",
+     "url": "https://n.news.naver.com/mnews/article/016/0002525640?sid=105",
+     "score": 1.0
+    },
+    {
+     "title": "\"일상으로 파고드는 마약, 과학기술로 해법 모색\" 독성연, 17일 포럼",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-09-08",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=109162",
+     "score": 0.8917
+    },
+    {
+     "title": "[사이언스게시판] 국가독성과학연구소, 2025 제3회 독성정책 연구포럼 ...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-09-08",
+     "url": "https://n.news.naver.com/mnews/article/584/0000034302?sid=105",
+     "score": 0.8886
+    },
+    {
+     "title": "독성연, '마약, 과학이 말하는 진실' 독성정책 포럼",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-09-08",
+     "url": "https://n.news.naver.com/mnews/article/001/0015612363?sid=102",
+     "score": 0.8617
+    },
+    {
+     "title": "'일상 속 마약' 과학기술로 해법 찾는다",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2025-09-08",
+     "url": "https://n.news.naver.com/mnews/article/656/0000146826?sid=101",
+     "score": 0.7715
+    },
+    {
+     "title": "국가독성과학연구소, 과학기술로 마약 척결 해법 모색",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-09-08",
+     "url": "https://n.news.naver.com/mnews/article/003/0013467679?sid=102",
+     "score": 0.7377
+    }
+   ],
+   "review": 1,
+   "n_articles": 6,
+   "n_media": 6,
+   "first": "2025-09-08"
+  },
+  "22726": {
+   "articles": [
+    {
+     "title": "KIT, '2025 중소기업 기술·경영혁신대전' 대통령표창 수상",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2025-09-05",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2325334",
+     "score": 0.7409
+    },
+    {
+     "title": "KIT, '2025 중소기업 기술·경영혁신대전' 대통령표창",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/014/0005402169?sid=105",
+     "score": 0.7387
+    },
+    {
+     "title": "KIT, '중소기업 기술·경영혁신대전' 대통령표창",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-09-05",
+     "url": "https://www.kukinews.com/article/view/kuk202509050034",
+     "score": 0.7305
+    },
+    {
+     "title": "KIT '2025 중소기업 기술·경영혁신대전'에서 대통령표창",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/079/0004063045?sid=102",
+     "score": 0.7252
+    },
+    {
+     "title": "KIT, '중소기업 기술·경영혁신대전' 대통령 표창 수상",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/003/0013463348?sid=102",
+     "score": 0.7179
+    },
+    {
+     "title": "독성연, 중소기업 기술혁신 부문 대통령 표창 수상",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/008/0005246131?sid=105",
+     "score": 0.7055
+    },
+    {
+     "title": "국가독성硏, 中企 R&D 혁신·기술사업화 주도…대통령표창 수상",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/016/0002524550?sid=105",
+     "score": 0.6911
+    },
+    {
+     "title": "독성硏, 2025 중소기업 기술·경영혁신대전 대통령표창",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-09-05",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/83622",
+     "score": 0.6789
+    },
+    {
+     "title": "[사이언스게시판] 우주청, 6일 '한국로봇항공기 경연대회' 개최 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-09-05",
+     "url": "https://n.news.naver.com/mnews/article/584/0000034254?sid=105",
+     "score": 0.5859
+    }
+   ],
+   "review": 0,
+   "n_articles": 9,
+   "n_media": 9,
+   "first": "2025-09-05"
+  },
+  "22725": {
+   "articles": [
+    {
+     "title": "KIT, 초격차 바이오기업과 세계로...'대·중견 오픈이노베이션·글로벌 ...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-08-26",
+     "url": "https://n.news.naver.com/mnews/article/030/0003343896?sid=105",
+     "score": 0.9167
+    },
+    {
+     "title": "국가독성과학연구소, 초격차 바이오기업 ‘글로벌사업화’ 전폭 지원",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-08-26",
+     "url": "https://n.news.naver.com/mnews/article/016/0002519625?sid=105",
+     "score": 0.6545
+    },
+    {
+     "title": "K-바이오 스타트업, 글로벌 투자유치·협업 기회 모색",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-08-26",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/82722",
+     "score": 0.6493
+    }
+   ],
+   "review": 4,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-08-26"
+  },
+  "22718": {
+   "articles": [
+    {
+     "title": "독성연, 美 큐리바이오와 '대체시험법' 글로벌 협력 본격화",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-08-14",
+     "url": "https://n.news.naver.com/mnews/article/030/0003340819?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "국가독성과학연구소, ‘대체시험법’ 글로벌 협력",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2025-08-14",
+     "url": "https://n.news.naver.com/mnews/article/014/0005391838?sid=105",
+     "score": 0.7667
+    },
+    {
+     "title": "동물대체시험법, 美와 글로벌 협력 추진",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-08-14",
+     "url": "https://n.news.naver.com/mnews/article/029/0002975471?sid=105",
+     "score": 0.7667
+    },
+    {
+     "title": "독성硏·큐리바이오 선진 수준 동물대체시험법 공동 개발",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-08-14",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/81789",
+     "score": 0.7162
+    },
+    {
+     "title": "선진 동물 대체시험법 개발 맞손",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-08-17",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2217298",
+     "score": 0.7736
+    }
+   ],
+   "review": 5,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-08-14"
+  },
+  "22714": {
+   "articles": [
+    {
+     "title": "조현병 치료제, 태아·청소년기 뇌 신경 발달 방해",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/029/0002975369?sid=105",
+     "score": 0.8613
+    },
+    {
+     "title": "국가독성과학연구소 \"조현병 치료제 할로페리돌, 뇌 발달 방해\"",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/079/0004055343?sid=102",
+     "score": 0.8381
+    },
+    {
+     "title": "독성硏, '향정신병 약물' 장기복용 뇌 발달 방해 경고",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-08-13",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/81703",
+     "score": 0.7963
+    },
+    {
+     "title": "\"조현병 치료제 '할로페리돌', 성장기 뇌 신경 발달 억제\"",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/001/0015563739?sid=102",
+     "score": 0.763
+    },
+    {
+     "title": "조현병 치료제 '할로페리돌' 괜찮나…뇌 크기 줄고 신경 발달 방해",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/008/0005235593?sid=105",
+     "score": 0.7173
+    },
+    {
+     "title": "조현병 치료제 '할로페리돌' 뇌 발달 방해...독성연, 유해성 입증",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/030/0003340460?sid=105",
+     "score": 0.7171
+    },
+    {
+     "title": "“조현병 치료제 장기복용?” 자칫하면 큰일…청소년 뇌 발달 악영향",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-08-13",
+     "url": "https://n.news.naver.com/mnews/article/016/0002513940?sid=105",
+     "score": 0.6774
+    },
+    {
+     "title": "조현병 치료제 '할돌', 뇌 발달 현격히 저해 \"확인\"",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2025-08-14",
+     "url": "https://n.news.naver.com/mnews/article/092/0002386146?sid=105",
+     "score": 0.7118
+    },
+    {
+     "title": "독성과학硏 “조현병 치료제 청소년기 뇌발달에 악영향”",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-08-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002514460?sid=105",
+     "score": 0.6878
+    }
+   ],
+   "review": 3,
+   "n_articles": 9,
+   "n_media": 8,
+   "first": "2025-08-13"
+  },
+  "22713": {
+   "articles": [
+    {
+     "title": "독성연-美 보스톤 '심바이오' 협약···\"초격차 바이오기업 글로벌 진출...",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-08-11",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=108843",
+     "score": 0.975
+    },
+    {
+     "title": "KIT, 美 심바이오와 MOU…\"바이오기업 글로벌 투자유치 견인\"",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-08-11",
+     "url": "https://n.news.naver.com/mnews/article/008/0005234035?sid=105",
+     "score": 0.95
+    },
+    {
+     "title": "KIT-심바이오, 초격차 바이오기업 지원 협업",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-08-11",
+     "url": "https://www.kukinews.com/article/view/kuk202508110160",
+     "score": 0.8756
+    },
+    {
+     "title": "KIT, 美 보스턴 '심바이오'와 업무 협약...사업화 성과 견인 협력",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-08-11",
+     "url": "https://n.news.naver.com/mnews/article/030/0003339816?sid=105",
+     "score": 0.875
+    },
+    {
+     "title": "국가독성과학硏, ‘초격차기업’ 글로벌 투자유치 총력전",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-08-11",
+     "url": "https://n.news.naver.com/mnews/article/016/0002512833?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "KIT, 미국 보스턴 소재 심바이오와 업무 협약",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2025-08-11",
+     "url": "https://n.news.naver.com/mnews/article/092/0002385648?sid=105",
+     "score": 0.675
+    },
+    {
+     "title": "[사이언스게시판] 제15회 전국 고등학생 바이오안전성·바이오산업 토론...",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-08-12",
+     "url": "https://n.news.naver.com/mnews/article/584/0000033850?sid=105",
+     "score": 0.736
+    }
+   ],
+   "review": 1,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2025-08-11"
+  },
+  "22678": {
+   "articles": [
+    {
+     "title": "국가독성연구소, 실내 공기 미생물의 폐 손상 유발 가능성 확인",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-07-18",
+     "url": "https://n.news.naver.com/mnews/article/079/0004046393?sid=102",
+     "score": 0.6913
+    },
+    {
+     "title": "공기 중 미생물 폐 손상 유발한다",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-07-18",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2215834",
+     "score": 0.5926
+    },
+    {
+     "title": "평생 노출돼도 건강에 해롭지 않을 실내 곰팡이·세균 기준은? 국내 연...",
+     "media": "키즈맘",
+     "grade": "미분류",
+     "date": "2025-07-18",
+     "url": "https://www.kizmom.com/news/articleView.html?idxno=102541",
+     "score": 0.5664
+    },
+    {
+     "title": "실내 공기 중 미생물, 폐 건강에 해롭다…국내 첫 독성 기준 제시",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-07-18",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/79787",
+     "score": 0.5663
+    },
+    {
+     "title": "폐 손상 유발하는 실내 공기 세균·곰팡이… 독성연 연구진, 인체 위해...",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2025-07-20",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20250720010006885",
+     "score": 0.5605
+    }
+   ],
+   "review": 6,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-07-18"
+  },
+  "22600": {
+   "articles": [
+    {
+     "title": "KIT, '플라스틱, 먹고 마시고 숨 쉬는 시대'를 말하다",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2025-06-18",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2291359",
+     "score": 0.8
+    }
+   ],
+   "review": 1,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-06-18"
+  },
+  "22594": {
+   "articles": [
+    {
+     "title": "독성연 지원 32개 '바이오 주자들' 미 보스톤 출격",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-06-17",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=108247",
+     "score": 0.66
+    }
+   ],
+   "review": 4,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-06-17"
+  },
+  "22593": {
+   "articles": [
+    {
+     "title": "코로나-폐 손상 악화 상관관계 입증",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-06-11",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2213549",
+     "score": 0.7
+    },
+    {
+     "title": "독성연, 코로나-폐 손상 악화 관계 입증…\"후유증 예측 근거 마련\"",
+     "media": "아시아투데이",
+     "grade": "미분류",
+     "date": "2025-06-11",
+     "url": "https://www.asiatoday.co.kr/view.php?key=20250611010004689",
+     "score": 0.6659
+    },
+    {
+     "title": "폐 질환시 코로나19 걸리면 폐 손상 악화···독성연, 동물 실험으로 입...",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-06-11",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=108191",
+     "score": 0.6622
+    }
+   ],
+   "review": 2,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-06-11"
+  },
+  "22585": {
+   "articles": [
+    {
+     "title": "환경유해물질, 뇌 속 염증까지 유발…별세포 과활성화 상태 만들어",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-05-28",
+     "url": "https://n.news.naver.com/mnews/article/029/0002957965?sid=105",
+     "score": 0.8622
+    },
+    {
+     "title": "KIT, 환경 유해물질 PFOA 뇌 염증 유발 규명",
+     "media": "대전MBC",
+     "grade": "미분류",
+     "date": "2025-05-28",
+     "url": "https://tjmbc.co.kr/article/SJuBFVqe1XYSGSeGU",
+     "score": 0.7756
+    },
+    {
+     "title": "KIT, 환경 유해물질 'PFOA' 뇌 염증 유발 메커니즘 규명",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-28",
+     "url": "https://n.news.naver.com/mnews/article/030/0003316654?sid=105",
+     "score": 0.6077
+    },
+    {
+     "title": "독성硏, '영원한 화학물질' PFOA가 뇌 염증 일으키는 기제 밝혀",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-05-28",
+     "url": "https://n.news.naver.com/mnews/article/001/0015415552?sid=101",
+     "score": 0.5511
+    },
+    {
+     "title": "KIT, 환경 유해물질 PFOA 뇌 염증 유발 규명",
+     "media": "대전MBC",
+     "grade": "미분류",
+     "date": "2025-05-29",
+     "url": "https://tjmbc.co.kr/article/BKg4LHSjeXTqsuD0qFOEdu",
+     "score": 0.757
+    }
+   ],
+   "review": 4,
+   "n_articles": 5,
+   "n_media": 4,
+   "first": "2025-05-28"
+  },
+  "22584": {
+   "articles": [
+    {
+     "title": "“공여 장기 부족 극복” 독성과학硏, 동물장기이식 임상방안 모색",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-05-27",
+     "url": "https://n.news.naver.com/mnews/article/016/0002477008?sid=105",
+     "score": 0.9041
+    },
+    {
+     "title": "KIT, 공여 장기 부족 극복 위한 '이종장기이식 워크숍' 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-27",
+     "url": "https://n.news.naver.com/mnews/article/030/0003316184?sid=105",
+     "score": 0.78
+    },
+    {
+     "title": "[게시판] KIT, '공여 부족 극복' 이종장기이식 워크숍",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-05-27",
+     "url": "https://n.news.naver.com/mnews/article/001/0015413875?sid=105",
+     "score": 0.7205
+    }
+   ],
+   "review": 2,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-05-27"
+  },
+  "22583": {
+   "articles": [
+    {
+     "title": "유망바이오기업 23개사, 독성연과 ‘어깨동무’ 선정",
+     "media": "서울경제",
+     "grade": "경제지",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/011/0004489742?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "KIT, 유망바이오기업 23개사와 '어깨동무'",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/030/0003316003?sid=105",
+     "score": 0.7414
+    },
+    {
+     "title": "[과학게시판] GIST·MIT, AI 로보틱스 융합 기술 워크숍 外",
+     "media": "조선비즈",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/366/0001080290?sid=105",
+     "score": 0.6807
+    },
+    {
+     "title": "“비임상 기술 전수” 독성과학硏, 바이오기업 글로벌 경쟁력 키운다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/016/0002476119?sid=105",
+     "score": 0.6745
+    },
+    {
+     "title": "23개 유망 바이오기업 'KIT어깨동무기업' 참여",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "https://www.kukinews.com/article/view/kuk202505260165",
+     "score": 0.6473
+    },
+    {
+     "title": "[사이언스게시판] 유상임 과기정통부 장관, 한국연구재단 현장 방문 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/584/0000032546?sid=105",
+     "score": 0.6139
+    },
+    {
+     "title": "독성과학연, 23개 유망 바이오기업 '어깨동무기업' 선정",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/001/0015410854?sid=105",
+     "score": 0.606
+    },
+    {
+     "title": "\"우리가 미래 글로벌 유망 바이오기업\"…독성연, 23개 유망기업과 `어깨...",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/029/0002957350?sid=105",
+     "score": 0.5904
+    },
+    {
+     "title": "KIT 협약 통해 바이오기업 지원 확대",
+     "media": "제민일보",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=805960",
+     "score": 0.5833
+    },
+    {
+     "title": "유망 바이오 23곳, 국가독성과학연과 맞손…'어깨동무기업' 협약 체결",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-05-26",
+     "url": "https://n.news.naver.com/mnews/article/008/0005199186?sid=105",
+     "score": 0.5821
+    }
+   ],
+   "review": 3,
+   "n_articles": 10,
+   "n_media": 10,
+   "first": "2025-05-26"
+  },
+  "22582": {
+   "articles": [
+    {
+     "title": "식물에 붙이면 유해물질 실시간 확인, 독성연 웨어러블 센서 개발",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-05-20",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=107959",
+     "score": 0.8856
+    },
+    {
+     "title": "식물 유해물질 여부 실시간 감지하는 고성능 센서 개발",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2025-05-20",
+     "url": "https://n.news.naver.com/mnews/article/092/0002374938?sid=105",
+     "score": 0.8497
+    },
+    {
+     "title": "독성연, 식물 부착형 유해물질 실시간 감지 센서 개발",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-20",
+     "url": "https://n.news.naver.com/mnews/article/030/0003314025?sid=105",
+     "score": 0.7047
+    },
+    {
+     "title": "“식물 잎에 붙이면” 유해물질 실시간 감지…독성과학硏, 웨어러블 센...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-05-20",
+     "url": "https://n.news.naver.com/mnews/article/016/0002473539?sid=105",
+     "score": 0.6527
+    },
+    {
+     "title": "독성과학硏, 식물용 실시간 유해물질 감지 센서 개발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-05-20",
+     "url": "https://n.news.naver.com/mnews/article/001/0015399209?sid=102",
+     "score": 0.5978
+    },
+    {
+     "title": "식물에 붙여서 유해물질 신속하게 감지하는 센서 개발",
+     "media": "YTN 사이언스",
+     "grade": "미분류",
+     "date": "2025-05-22",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&hcd=&key=202505221109265677",
+     "score": 0.8974
+    },
+    {
+     "title": "[사이다] ①식물용 센서 개발",
+     "media": "YTN 사이언스",
+     "grade": "미분류",
+     "date": "2025-05-23",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&hcd=0047&key=202505231602596260",
+     "score": 0.7639
+    },
+    {
+     "title": "국가독성과학연구소, 고성능 웨어러블 식물 센서 개발",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-05-26",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/75661",
+     "score": 0.6117
+    }
+   ],
+   "review": 2,
+   "n_articles": 8,
+   "n_media": 7,
+   "first": "2025-05-20"
+  },
+  "22579": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소, 농약 위해성 평가 공동 심포지엄 개최",
+     "media": "노컷뉴스",
+     "grade": "미분류",
+     "date": "2025-05-13",
+     "url": "https://n.news.naver.com/mnews/article/079/0004023596?sid=102",
+     "score": 0.7
+    },
+    {
+     "title": "KIT-농업과학원 '첨단 독성시험법 활용 농약 위해성평가 심포지엄' 개최",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-05-13",
+     "url": "https://www.kukinews.com/article/view/kuk202505130075",
+     "score": 0.5894
+    }
+   ],
+   "review": 5,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2025-05-13"
+  },
+  "22577": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소 “세포배양식품 원료 독성시험 기술 개발”",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-05-08",
+     "url": "https://n.news.naver.com/mnews/article/016/0002468394?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "KIT '세포배양식품 안전성 기준 확립' 세미나 개최",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-05-08",
+     "url": "https://www.kukinews.com/article/view/kuk202505080285",
+     "score": 0.8
+    },
+    {
+     "title": "KIT, 국내 '세포배양식품' 안전성 평가 동향 세미나 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-08",
+     "url": "https://n.news.naver.com/mnews/article/030/0003310321?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "[사이언스게시판] 국립중앙과학관, 13일부터 물고기 특별전 개최 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-05-08",
+     "url": "https://n.news.naver.com/mnews/article/584/0000032250?sid=105",
+     "score": 0.7851
+    }
+   ],
+   "review": 1,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2025-05-08"
+  },
+  "22576": {
+   "articles": [
+    {
+     "title": "국가독성과학연구소 새 출발 “차세대 독성평가 원천기술 확보”",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-04-29",
+     "url": "https://n.news.naver.com/mnews/article/016/0002464613?sid=105",
+     "score": 0.85
+    },
+    {
+     "title": "독성과학연, 기관명칭 변경 및 23주년 설립 기념식",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-04-29",
+     "url": "https://n.news.naver.com/mnews/article/029/0002951483?sid=105",
+     "score": 0.7681
+    },
+    {
+     "title": "\"안전성평가연구소→국가독성과학연구소\" 새 출발",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-04-29",
+     "url": "https://www.kukinews.com/article/view/kuk202504290227",
+     "score": 0.7522
+    },
+    {
+     "title": "'새 이름' 단 독성과학연구소, 공공·전문성 확보 의지 전한다",
+     "media": "아시아투데이",
+     "grade": "미분류",
+     "date": "2025-04-29",
+     "url": "https://www.asiatoday.co.kr/view.php?key=20250429010017645",
+     "score": 0.7279
+    },
+    {
+     "title": "[과학게시판] KAIST 미술관, 반고흐·톰블리 작품 전시 外",
+     "media": "조선비즈",
+     "grade": "미분류",
+     "date": "2025-04-29",
+     "url": "https://n.news.naver.com/mnews/article/366/0001073376?sid=105",
+     "score": 0.6462
+    },
+    {
+     "title": "23살 '독성연' 새 출발 \"핵심 임무와 사명 재정의로 역할 강화\"",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-04-29",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=107759",
+     "score": 0.5792
+    },
+    {
+     "title": "기관명 변경 KIT, 새출발 의미 담아 23주년 '기념'",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-04-29",
+     "url": "https://n.news.naver.com/mnews/article/030/0003308223?sid=105",
+     "score": 0.5701
+    }
+   ],
+   "review": 0,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2025-04-29"
+  },
+  "22575": {
+   "articles": [
+    {
+     "title": "KIT, 佛 보건의학연구원과 신경발달독성평가법 공동 개발",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-04-30",
+     "url": "https://n.news.naver.com/mnews/article/029/0002951721?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "“끔찍한 동물실험 대체” 韓-佛, ‘신경발달독성 평가법’ 개발 착수",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-04-30",
+     "url": "https://n.news.naver.com/mnews/article/016/0002465017?sid=105",
+     "score": 0.7971
+    },
+    {
+     "title": "국가독성과학연·佛보건의학연구원, 대체모델 독성평가 공동연구",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-04-30",
+     "url": "https://n.news.naver.com/mnews/article/001/0015361592?sid=105",
+     "score": 0.775
+    },
+    {
+     "title": "'동물실험 대체 독성연구 협력'… KIT-프랑스 국립보건의학연구원, 맞손",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-04-30",
+     "url": "https://www.kukinews.com/article/view/kuk202504300076",
+     "score": 0.7439
+    },
+    {
+     "title": "[과학게시판] 생명연, 동물생물안전 3등급 연구시설 증축 첫 삽 外",
+     "media": "조선비즈",
+     "grade": "미분류",
+     "date": "2025-04-30",
+     "url": "https://n.news.naver.com/mnews/article/366/0001073756?sid=105",
+     "score": 0.7053
+    }
+   ],
+   "review": 0,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-04-30"
+  },
+  "22560": {
+   "articles": [
+    {
+     "title": "독성연, 2025 초격차 바이오헬스 ‘새 얼굴’ 14개사 선정",
+     "media": "서울경제",
+     "grade": "경제지",
+     "date": "2025-04-16",
+     "url": "https://n.news.naver.com/mnews/article/011/0004474662?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "글로벌 시장 진출 정조준…‘K-BIO’ 대표기업이 뛴다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-04-16",
+     "url": "https://n.news.naver.com/mnews/article/016/0002457992?sid=105",
+     "score": 0.7403
+    },
+    {
+     "title": "독성연, 초격차 바이오헬스 '새 얼굴' 14개사 선정",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-04-16",
+     "url": "https://n.news.naver.com/mnews/article/030/0003303903?sid=105",
+     "score": 0.7145
+    },
+    {
+     "title": "독성연, 바이오헬스 신약·소재 분야 초격차기업 14곳 최종 선정",
+     "media": "데일리안",
+     "grade": "미분류",
+     "date": "2025-04-16",
+     "url": "https://n.news.naver.com/mnews/article/119/0002945787?sid=105",
+     "score": 0.5549
+    }
+   ],
+   "review": 11,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2025-04-16"
+  },
+  "22571": {
+   "articles": [
+    {
+     "title": "KIT, 바이오코리아 2025서 국가 대표 바이오기술 '대방출'",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-05-07",
+     "url": "https://n.news.naver.com/mnews/article/030/0003309899?sid=105",
+     "score": 0.6227
+    }
+   ],
+   "review": 6,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-05-07"
+  },
+  "22554": {
+   "articles": [
+    {
+     "title": "독성과학연구소, 유망바이오기업 기술사업화 돕는다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-04-08",
+     "url": "https://n.news.naver.com/mnews/article/016/0002454029?sid=105",
+     "score": 0.7478
+    },
+    {
+     "title": "KIT, 18일까지 패밀리기업 '어깨동무기업' 신규 모집",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-04-08",
+     "url": "https://n.news.naver.com/mnews/article/030/0003301194?sid=105",
+     "score": 0.6836
+    }
+   ],
+   "review": 0,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2025-04-08"
+  },
+  "22553": {
+   "articles": [
+    {
+     "title": "KIT, 대만 국가위생연과 동물실험 대체 기술 공동 심포지엄 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-04-07",
+     "url": "https://n.news.naver.com/mnews/article/030/0003300945?sid=105",
+     "score": 0.732
+    },
+    {
+     "title": "\"동물실험 대체기술 개발\" KIT-대만국가위생연구원 심포지엄",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-04-07",
+     "url": "https://www.kukinews.com/article/view/kuk202504070197",
+     "score": 0.7068
+    },
+    {
+     "title": "KIT, 대만 국가위생연구원과 ‘동물실험 대체기술’ 개발 추진",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-04-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002453477?sid=105",
+     "score": 0.654
+    },
+    {
+     "title": "동물실험 대체기술 개발 나선다…한·대만, 공동 심포지엄 개최",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-04-07",
+     "url": "https://n.news.naver.com/mnews/article/029/0002946468?sid=105",
+     "score": 0.5996
+    },
+    {
+     "title": "\"실험동물 없는 연구개발 가능할까\" 독성연, 대만 위생연과 심포지엄",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-04-08",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=107511",
+     "score": 0.5501
+    }
+   ],
+   "review": 0,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-04-07"
+  },
+  "22545": {
+   "articles": [
+    {
+     "title": "안전성평가연, 국가독성과학연구소로 새 출발",
+     "media": "YTN 사이언스",
+     "grade": "미분류",
+     "date": "2025-03-31",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&hcd=&key=202503311104081976",
+     "score": 0.7649
+    },
+    {
+     "title": "'안전성평가연구소' 새출발…\"국가독성과학연구소 됐다\"",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/003/0013153480?sid=102",
+     "score": 0.6577
+    },
+    {
+     "title": "안전성평가연구소, '국가독성과학연구소'로 새출발…23년만 개명",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/008/0005173129?sid=105",
+     "score": 0.6524
+    },
+    {
+     "title": "안전성평가연구소, '국가독성과학연구소'로 새출발",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/584/0000031641?sid=105",
+     "score": 0.642
+    },
+    {
+     "title": "안전성평가연구소, '국가독성과학연구소'로 새롭게 출범",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-03-31",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/73405",
+     "score": 0.6366
+    },
+    {
+     "title": "안전성평가연구소, ‘국가독성연구소’로 새 출발",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/009/0005468114?sid=105",
+     "score": 0.6338
+    },
+    {
+     "title": "\"국가독성과학연구소로 불러 주세요\"…안전성평가연구소 기관 명칭 변경",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/029/0002944677?sid=105",
+     "score": 0.6251
+    },
+    {
+     "title": "안전성평가연구소→국가독성과학연구소로 새출발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/001/0015299808?sid=102",
+     "score": 0.6198
+    },
+    {
+     "title": "안전성평가연구소, 국가독성과학연구소로 새 출발",
+     "media": "금강일보",
+     "grade": "미분류",
+     "date": "2025-03-31",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1081979",
+     "score": 0.6181
+    },
+    {
+     "title": "안전성평가연구소 '국가독성과학연구소'로 새출발… 기관 정체성·비전...",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2025-03-31",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20250331010009959",
+     "score": 0.6143
+    },
+    {
+     "title": "“이름까지 바꿨다” 안전성평가연구소…‘국가독성과학연구소’로 환...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/016/0002450116?sid=105",
+     "score": 0.6138
+    },
+    {
+     "title": "안전성평가연, '국가독성과학연구소'로 새 출발",
+     "media": "이데일리",
+     "grade": "인터넷",
+     "date": "2025-03-31",
+     "url": "https://n.news.naver.com/mnews/article/018/0005974695?sid=105",
+     "score": 0.5957
+    },
+    {
+     "title": "'국가독성과학연구소'로 새출발, 안전성연 23년만에 기관명 변경",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2025-03-31",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=107392",
+     "score": 0.568
+    },
+    {
+     "title": "안전성평가연구소, '국가독성과학연구소'로 새출발",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2025-04-01",
+     "url": "https://n.news.naver.com/mnews/article/656/0000126845?sid=101",
+     "score": 0.6395
+    },
+    {
+     "title": "국가독성과학연구소, 새로운 이름 대외 선포",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2025-04-29",
+     "url": "https://n.news.naver.com/mnews/article/656/0000130480?sid=101",
+     "score": 0.5763
+    }
+   ],
+   "review": 4,
+   "n_articles": 15,
+   "n_media": 14,
+   "first": "2025-03-31"
+  },
+  "22533": {
+   "articles": [
+    {
+     "title": "[쿠키과학] 살충제 함유 계면활성제, 인체 악영향 우려",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-03-07",
+     "url": "https://www.kukinews.com/article/view/kuk202503070048",
+     "score": 0.8499
+    },
+    {
+     "title": "“아무도 몰랐다” 살충제 첨가 ‘계면활성제’…인체 독성 크게 증가시...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-03-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002438596?sid=105",
+     "score": 0.8371
+    },
+    {
+     "title": "살충제 부형제, 인간 독성 위험 증가시킬 수 있다",
+     "media": "CBC뉴스",
+     "grade": "미분류",
+     "date": "2025-03-07",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=488952",
+     "score": 0.803
+    },
+    {
+     "title": "살충제에 포함된 계면활성제, \"인체 독성 키울 수 있어\"",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2025-03-07",
+     "url": "http://www.tjb.co.kr/sub0301/bodo/view/id/73060",
+     "score": 0.7065
+    },
+    {
+     "title": "살충제에 부형제 넣자 곤충은 효능 줄고 인간은 독성↑",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2025-03-07",
+     "url": "https://n.news.naver.com/mnews/article/001/0015251163?sid=101",
+     "score": 0.614
+    }
+   ],
+   "review": 7,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2025-03-07"
+  },
+  "22526": {
+   "articles": [
+    {
+     "title": "K-초격차바이오기업, 日과 손잡고 글로벌 진출 ‘정조준’",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-02-18",
+     "url": "https://n.news.naver.com/mnews/article/016/0002430695?sid=105",
+     "score": 0.5868
+    }
+   ],
+   "review": 0,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-02-18"
+  },
+  "22520": {
+   "articles": [
+    {
+     "title": "제12대 한국독성병리학회장에 안전성평가연구소 김용범 박사",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/014/0005301767?sid=105",
+     "score": 1.0
+    },
+    {
+     "title": "[인사]제12대 한국독성병리학회장 김용범 안전성평가연구소 박사 선임",
+     "media": "불교방송",
+     "grade": "미분류",
+     "date": "2025-01-31",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4016549",
+     "score": 1.0
+    },
+    {
+     "title": "한국독성병리학회장에 김용범 안전성평가硏 박사",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/009/0005436392?sid=105",
+     "score": 0.9781
+    },
+    {
+     "title": "한국독성병리학회장에 안전성평가연구소 김용범 박사",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/003/0013040226?sid=102",
+     "score": 0.9681
+    },
+    {
+     "title": "한국독성병리학회장에 김용범 안전성평가연 박사 선임",
+     "media": "이데일리",
+     "grade": "인터넷",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/018/0005933744?sid=105",
+     "score": 0.9285
+    },
+    {
+     "title": "한국독성병리학회장에 김용범 안전성평가연 박사",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/016/0002422091?sid=105",
+     "score": 0.9173
+    },
+    {
+     "title": "김용범 안전성평가연 박사, 한국독성병리학회장 선임",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/029/0002932309?sid=105",
+     "score": 0.8984
+    },
+    {
+     "title": "안전성평가硏 김용범 박사, 한국독성병리학회장 선임",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-01-31",
+     "url": "https://n.news.naver.com/mnews/article/016/0002421899?sid=105",
+     "score": 0.8912
+    },
+    {
+     "title": "김용범 안전성평가연구소 박사, 한국독성병리학회장 선임",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2025-02-02",
+     "url": "https://n.news.naver.com/mnews/article/656/0000119962?sid=102",
+     "score": 1.0
+    }
+   ],
+   "review": 0,
+   "n_articles": 9,
+   "n_media": 8,
+   "first": "2025-01-31"
+  },
+  "22519": {
+   "articles": [
+    {
+     "title": "안전성평가연구소 윤석주 박사, 동물실험대체법학회장 선임",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-02-07",
+     "url": "https://www.kukinews.com/article/view/kuk202502070057",
+     "score": 1.0
+    },
+    {
+     "title": "윤석주 KIT 박사, 한국동물실험대체법학회 신임 회장 취임",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-02-07",
+     "url": "https://n.news.naver.com/mnews/article/030/0003281934?sid=105",
+     "score": 0.9719
+    },
+    {
+     "title": "한국동물실험대체법학회장에 안전성평가연구소 윤석주 박사 취임",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2025-02-07",
+     "url": "https://n.news.naver.com/mnews/article/014/0005304931?sid=105",
+     "score": 0.884
+    },
+    {
+     "title": "동물실험대체법학회 신임 회장에 윤석주 박사",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-02-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002425497?sid=105",
+     "score": 0.8762
+    },
+    {
+     "title": "안전성평가硏 윤석주 박사, 한국동물실험대체법학회 회장 취임",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-02-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002425262?sid=105",
+     "score": 0.8742
+    },
+    {
+     "title": "윤석주 KIT 박사, 한국동물실험대체법학회 신임 회장 선임",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2025-02-07",
+     "url": "https://n.news.naver.com/mnews/article/029/0002933861?sid=105",
+     "score": 0.7988
+    },
+    {
+     "title": "KIT 윤석주 박사, 한국동물실험대체법학회 신임 회장 취임",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2025-02-09",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20250209010002467",
+     "score": 0.9416
+    },
+    {
+     "title": "한국동물실험대체법학회장에 윤석주 안전성평가硏 박사",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2025-02-09",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2207565",
+     "score": 0.8226
+    }
+   ],
+   "review": 0,
+   "n_articles": 8,
+   "n_media": 7,
+   "first": "2025-02-07"
+  },
+  "22518": {
+   "articles": [
+    {
+     "title": "KIT, 올해의 우수연구자로 '심장 오가노이드 활용 심장독성 영향평가 기...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-02-05",
+     "url": "https://n.news.naver.com/mnews/article/030/0003281350?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "‘심장 오가노이드’ 개발…KIT, 올해 ‘우수연구자’ 이향애 박사",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-02-05",
+     "url": "https://n.news.naver.com/mnews/article/016/0002424119?sid=105",
+     "score": 0.76
+    },
+    {
+     "title": "KIT, 올해 우수연구 '심장오가노이드 활용 심장독성 영향평가' 기술",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2025-02-05",
+     "url": "https://n.news.naver.com/mnews/article/003/0013048897?sid=102",
+     "score": 0.6807
+    }
+   ],
+   "review": 0,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-02-05"
+  },
+  "22517": {
+   "articles": [
+    {
+     "title": "KIT, 초격차 바이오헬스 신규 참여기업 모집…5일 사업설명회 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2025-02-03",
+     "url": "https://n.news.naver.com/mnews/article/030/0003280275?sid=105",
+     "score": 0.5565
+    }
+   ],
+   "review": 4,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2025-02-03"
+  },
+  "22515": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 초격차 바이오헬스·VC 기관 등과 신년 간담회 개최",
+     "media": "yakup.com",
+     "grade": "미분류",
+     "date": "2025-01-16",
+     "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=305137",
+     "score": 0.64
+    },
+    {
+     "title": "韓 초격차 바이오헬스, VC와 손잡고 글로벌 진출 가속도",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2025-01-16",
+     "url": "https://n.news.naver.com/mnews/article/016/0002416840?sid=105",
+     "score": 0.6082
+    },
+    {
+     "title": "'초격차 바이오헬스기업 글로벌 진출 모색'… 안전성평가연구소 신년간...",
+     "media": "쿠키뉴스",
+     "grade": "미분류",
+     "date": "2025-01-16",
+     "url": "https://www.kukinews.com/article/view/kuk202501160200",
+     "score": 0.5623
+    }
+   ],
+   "review": 4,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2025-01-16"
+  },
+  "22505": {
+   "articles": [
+    {
+     "title": "동물실험 완벽대체 ‘오가노이드’…신약개발 패러다임 바꾼다",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-12-03",
+     "url": "https://n.news.naver.com/mnews/article/016/0002396367?sid=105",
+     "score": 0.78
+    }
+   ],
+   "review": 0,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2024-12-03"
+  },
+  "22498": {
+   "articles": [
+    {
+     "title": "“과불화화합물, 저농도서 갑상선암 증식·전이 유발”",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-10-15",
+     "url": "https://n.news.naver.com/mnews/article/421/0007844287?sid=102",
+     "score": 0.739
+    },
+    {
+     "title": "과불화화합물이 갑상선암 전이 촉진… 많이 쓰는 ‘이 물건’ 조심해야",
+     "media": "헬스조선",
+     "grade": "미분류",
+     "date": "2024-10-16",
+     "url": "https://n.news.naver.com/mnews/article/346/0000081563?sid=004",
+     "score": 0.7197
+    },
+    {
+     "title": "\"여성암 예방, 일생생활 속 발암 물질 피해야 해\"",
+     "media": "데일리팝",
+     "grade": "미분류",
+     "date": "2024-11-07",
+     "url": "http://www.dailypop.kr/news/articleView.html?idxno=82943",
+     "score": 0.5772
+    }
+   ],
+   "review": 9,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-10-15"
+  },
+  "22496": {
+   "articles": [
+    {
+     "title": "안전성평가연, 파킨슨병 치료제 ‘도파민 유사체’ 저독성 확인",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-09-20",
+     "url": "https://n.news.naver.com/mnews/article/421/0007798325?sid=102",
+     "score": 0.9992
+    },
+    {
+     "title": "“파킨슨병 치료제 독성·부작용↓” 안전성평가硏, 새 신약후보 물질 ...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-09-20",
+     "url": "https://n.news.naver.com/mnews/article/016/0002364734?sid=105",
+     "score": 0.941
+    },
+    {
+     "title": "안전성평가연구소, 새로운 도파민 유사체 DA-HA 기능 및 독성기전 규명",
+     "media": "코리아헬스로그",
+     "grade": "미분류",
+     "date": "2024-09-23",
+     "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=48297",
+     "score": 0.98
+    }
+   ],
+   "review": 1,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-09-20"
+  },
+  "22495": {
+   "articles": [
+    {
+     "title": "안전성평가연구소 23일 '독성정책 연구포럼'",
+     "media": "이투뉴스",
+     "grade": "미분류",
+     "date": "2024-09-13",
+     "url": "http://www.e2news.com/news/articleView.html?idxno=312590",
+     "score": 0.8
+    },
+    {
+     "title": "[게시판] 안전성평가연구소 23일 '독성정책 연구포럼'",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-09-13",
+     "url": "https://n.news.naver.com/mnews/article/001/0014931325?sid=102",
+     "score": 0.7828
+    },
+    {
+     "title": "안전성평가연구소 23일 독성정책 연구포럼 개최",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2024-09-18",
+     "url": "https://n.news.naver.com/mnews/article/656/0000105032?sid=102",
+     "score": 0.555
+    }
+   ],
+   "review": 0,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-09-13"
+  },
+  "22494": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 글로벌 TOP 전략연구 위한 연구·지원부서 재정비",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-09-12",
+     "url": "https://n.news.naver.com/mnews/article/030/0003239959?sid=102",
+     "score": 0.7
+    },
+    {
+     "title": "안전성평가硏, 연구조직 대대적 개편 단행",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-09-12",
+     "url": "https://n.news.naver.com/mnews/article/016/0002362372?sid=105",
+     "score": 0.6407
+    },
+    {
+     "title": "안전성평가연구소 조직 개편 단행…세계적 독성기관 입지 굳건히",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-09-12",
+     "url": "https://n.news.naver.com/mnews/article/421/0007787507?sid=102",
+     "score": 0.6109
+    },
+    {
+     "title": "[인사] 안전성평가연구소",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2024-09-12",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=105407",
+     "score": 0.557
+    }
+   ],
+   "review": 0,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2024-09-12"
+  },
+  "22482": {
+   "articles": [
+    {
+     "title": "안전성평가연구소 제9대 허정두 소장 취임",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/656/0000103432?sid=102",
+     "score": 0.9969
+    },
+    {
+     "title": "허정두 안전성평가연구소 신임 소장 취임 \"독성연구 새 패러다임 만들 ...",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2024-09-02",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20240902010000558",
+     "score": 0.8002
+    },
+    {
+     "title": "계약직 사원에서 소장까지…안전성평가연구소 허정두 소장 취임",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/031/0000866697?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "허정두 신임 KIT 소장 \"독성연구 새 패러다임 만들 것\"…취임식 갖고 본...",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/029/0002899622?sid=105",
+     "score": 0.7835
+    },
+    {
+     "title": "기술직 담당에서 소장으로…허정두 안전성평가연구소 제9대 소장 취임",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/008/0005084685?sid=102",
+     "score": 0.7732
+    },
+    {
+     "title": "허정두 9대 안전성평가연구소장 취임…기술원 출신 원장 탄생",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/030/0003236601?sid=102",
+     "score": 0.7704
+    },
+    {
+     "title": "“계약직 출발했는데 기관장까지” 입지전적 신화…이 사람, 대체 누구...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-09-02",
+     "url": "https://n.news.naver.com/mnews/article/016/0002357469?sid=105",
+     "score": 0.6633
+    }
+   ],
+   "review": 9,
+   "n_articles": 7,
+   "n_media": 7,
+   "first": "2024-09-02"
+  },
+  "22473": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 동물용 의약품 국제적 안전성 기준 마련",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-07-30",
+     "url": "https://n.news.naver.com/mnews/article/421/0007696765?sid=102",
+     "score": 1.0
+    },
+    {
+     "title": "KIT, 동물용 의약품 '국제 안전성 기준' 설정",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-07-30",
+     "url": "https://n.news.naver.com/mnews/article/003/0012698428?sid=102",
+     "score": 0.9551
+    },
+    {
+     "title": "안전성평가硏, ‘동물용 의약품’ 국제 안전성 기준 마련",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-08-01",
+     "url": "https://n.news.naver.com/mnews/article/016/0002344047?sid=105",
+     "score": 0.9769
+    }
+   ],
+   "review": 0,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-07-30"
+  },
+  "22455": {
+   "articles": [
+    {
+     "title": "미니돼지 심장이식 받은 원숭이, 27일 현재 100일간 생존",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/003/0012568692?sid=102",
+     "score": 0.9798
+    },
+    {
+     "title": "원숭이가 돼지심장 이식받아 100일 넘게 생존",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/014/0005190584?sid=105",
+     "score": 0.8699
+    },
+    {
+     "title": "돼지 심장 이식받은 원숭이, 100일째 살고 있다",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/029/0002876227?sid=105",
+     "score": 0.7763
+    },
+    {
+     "title": "형질전환 미니돼지 심장 이식 받은 영장류 100일 생존… 기존 60일 기록...",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2024-05-27",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20240527010007967",
+     "score": 0.7473
+    },
+    {
+     "title": "옵티팜, 이종심장 영장류 이식 기록 100일째 생존 중",
+     "media": "더퍼스트미디어",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=146360",
+     "score": 0.7396
+    },
+    {
+     "title": "옵티팜, 이종심장 이식 받은 영장류 100일 생존...'국내 최장 기록 달성...",
+     "media": "바이오타임즈",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "http://www.biotimes.co.kr/news/articleView.html?idxno=15357",
+     "score": 0.7347
+    },
+    {
+     "title": "옵티팜 \"형질전환 돼지 심장 이식 영장류 국내 최장 생존 기록 달성\"",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/014/0005190565?sid=101",
+     "score": 0.7346
+    },
+    {
+     "title": "옵티팜 \"이종 심장 이식받은 영장류, 100일 생존 기록 달성\"",
+     "media": "데일리한국",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1088040",
+     "score": 0.7329
+    },
+    {
+     "title": "돼지심장 이식 영장류 100일째 생존 … 국내 최장 기록",
+     "media": "충청타임즈",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=799147",
+     "score": 0.7193
+    },
+    {
+     "title": "옵티팜, ‘이종심장 이식’ 국내 최장 100일 생존 기록 달성",
+     "media": "이투데이",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "https://www.etoday.co.kr/news/view/2363845",
+     "score": 0.7112
+    },
+    {
+     "title": "“형질전환 미니돼지 심장 이식받은 영장류 100일 생존”",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/421/0007563448?sid=102",
+     "score": 0.7
+    },
+    {
+     "title": "옵티팜, ‘이종심장 이식’ 100일 생존 달성...국내 최장 생존 기록",
+     "media": "이데일리",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/018/0005749467?sid=101",
+     "score": 0.6973
+    },
+    {
+     "title": "옵티팜, ‘이종심장 이식’ 국내 최장 생존 기록 새로 썼다",
+     "media": "yakup.com",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "http://www.yakup.com/news/index.html?mode=view&cat=13&nid=294760",
+     "score": 0.6816
+    },
+    {
+     "title": "옵티팜 \"'이종심장 이식' 국내 최장 생존 기록 새로 썼다\"",
+     "media": "이뉴스투데이",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2132665",
+     "score": 0.6765
+    },
+    {
+     "title": "'돼지심장 이식' 100일째 생존…옵티팜 \"국내 최장 기록\"",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/003/0012568541?sid=102",
+     "score": 0.6706
+    },
+    {
+     "title": "돼지 심장 이식한 영장류 100일 넘게 생존…韓 최장기록",
+     "media": "조선비즈",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/366/0000994863?sid=105",
+     "score": 0.6689
+    },
+    {
+     "title": "“60일→100일 심장이 뛴다” 돼지심장 이식 원숭이…韓 최장 생존 신기...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/016/0002314038?sid=105",
+     "score": 0.6197
+    },
+    {
+     "title": "형질전환 미니돼지 심장 이식받은 영장류 100일 생존…KIT, 국내 최장 기...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/030/0003209185?sid=102",
+     "score": 0.6163
+    },
+    {
+     "title": "안전성평가연구소 “미니돼지 심장이식 받은 영장류, 100일 생존...국내...",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/009/0005309521?sid=105",
+     "score": 0.5844
+    },
+    {
+     "title": "미니돼지 심장 이식받은 원숭이 100일 생존…\"최장 기록\"",
+     "media": "MBN",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/057/0001820043?sid=102",
+     "score": 0.5696
+    },
+    {
+     "title": "미니돼지 심장 이식받은 영장류 '국내 최장' 100일 생존",
+     "media": "JTBC",
+     "grade": "미분류",
+     "date": "2024-05-27",
+     "url": "https://n.news.naver.com/mnews/article/437/0000394456?sid=102",
+     "score": 0.5507
+    },
+    {
+     "title": "형질 전환 돼지 심장 이식 받은 원숭이 100일 생존",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2024-05-28",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=104268",
+     "score": 0.7549
+    },
+    {
+     "title": "옵티팜, '이종 장기' 이식 새역사",
+     "media": "축산경제신문",
+     "grade": "미분류",
+     "date": "2024-05-31",
+     "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=71810",
+     "score": 0.7871
+    }
+   ],
+   "review": 3,
+   "n_articles": 23,
+   "n_media": 21,
+   "first": "2024-05-27"
+  },
+  "22454": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 태반·배아의 심혈관계 발달 조절 메커니즘 발견",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-05-22",
+     "url": "https://n.news.naver.com/mnews/article/421/0007554929?sid=102",
+     "score": 0.7
+    },
+    {
+     "title": "KIT, 태반·배아 심혈관계 발달 조절 메커니즘 발견",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-05-22",
+     "url": "https://n.news.naver.com/mnews/article/030/0003208250?sid=102",
+     "score": 0.7
+    }
+   ],
+   "review": 0,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2024-05-22"
+  },
+  "22453": {
+   "articles": [],
+   "review": 4,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22427": {
+   "articles": [
+    {
+     "title": "KIT, 간암 종양 억제하는 천연물 메커니즘 추가 규명",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-04-16",
+     "url": "https://n.news.naver.com/mnews/article/003/0012495253?sid=102",
+     "score": 0.9799
+    },
+    {
+     "title": "“식물 ‘황금’에 숨겨진 비밀” 아무도 몰랐다…간암 종양 억제 효능...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-04-16",
+     "url": "https://n.news.naver.com/mnews/article/016/0002295652?sid=105",
+     "score": 0.9453
+    },
+    {
+     "title": "식물 황금의 '스쿠텔라레인' 간암 종양 억제 효과 입증",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-04-16",
+     "url": "https://n.news.naver.com/mnews/article/001/0014633322?sid=102",
+     "score": 0.8932
+    },
+    {
+     "title": "국내연구진 '스쿠텔라레인' 간암 억제 메커니즘 추가 규명",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-04-16",
+     "url": "https://n.news.naver.com/mnews/article/421/0007483947?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "안전성평가연구소, 천연물 유래 스쿠텔라레인이 종양 억제하는 메커니...",
+     "media": "코리아헬스로그",
+     "grade": "미분류",
+     "date": "2024-04-22",
+     "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=45984",
+     "score": 0.9357
+    }
+   ],
+   "review": 1,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2024-04-16"
+  },
+  "22404": {
+   "articles": [
+    {
+     "title": "안전성평가硏, 獨과 국제공동연구 협력체계 가동",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-03-06",
+     "url": "https://n.news.naver.com/mnews/article/016/0002276117?sid=105",
+     "score": 0.8
+    },
+    {
+     "title": "안전성평가연, 독일연방위해평가원과 본격 협력체계 가동",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-03-06",
+     "url": "https://n.news.naver.com/mnews/article/001/0014547105?sid=102",
+     "score": 0.78
+    },
+    {
+     "title": "[사이언스게시판] 화학연. 탄소중립화학공정실증센터 6일 개소 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2024-03-07",
+     "url": "https://n.news.naver.com/mnews/article/584/0000026177?sid=105",
+     "score": 0.6388
+    }
+   ],
+   "review": 1,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-03-06"
+  },
+  "22403": {
+   "articles": [
+    {
+     "title": "생활속 화학품 '과불화화합물' 뇌 영향 종류별로 달라",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/003/0012405675?sid=102",
+     "score": 0.8994
+    },
+    {
+     "title": "안전성평가연구소, 과불화화합물 종류에 따라 뇌에 다른 영향",
+     "media": "TJB 티제이비",
+     "grade": "미분류",
+     "date": "2024-03-04",
+     "url": "http://www.tjb.co.kr/news05/bodo/view/id/67756",
+     "score": 0.825
+    },
+    {
+     "title": "안전성평가연구소 \"과불화화합물, 뇌 신경세포 사멸 등 유발 가능\"",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/421/0007388904?sid=102",
+     "score": 0.7554
+    },
+    {
+     "title": "테이크아웃 커피잔 속 화학물질 위험하다…뇌 신경세포 변화에 영향",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/029/0002858836?sid=105",
+     "score": 0.7473
+    },
+    {
+     "title": "일회용 커피잔이 신체에 끼치는 악영향…연구",
+     "media": "디지털투데이 (DigitalToday)",
+     "grade": "미분류",
+     "date": "2024-03-04",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=508100",
+     "score": 0.7093
+    },
+    {
+     "title": "“일회용컵 커피 못마시겠네” 충격적 결과…독성 유발, 뇌 신경세포 없...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/016/0002275183?sid=105",
+     "score": 0.705
+    },
+    {
+     "title": "뇌 세포, 화학물질 종류에 따라 반응 달라…노출 시 사멸도",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/008/0005007099?sid=105",
+     "score": 0.6698
+    },
+    {
+     "title": "안전성평가연 \"과불화화합물 종류에 따라 뇌에 다른 영향 미쳐\"",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-03-04",
+     "url": "https://n.news.naver.com/mnews/article/001/0014540561?sid=102",
+     "score": 0.6684
+    },
+    {
+     "title": "안전성평가연 “과불화화합물, 뇌 신경세포 사멸 등 유발 가능”",
+     "media": "중앙일보",
+     "grade": "종합지",
+     "date": "2024-03-05",
+     "url": "https://n.news.naver.com/mnews/article/025/0003345250?sid=102",
+     "score": 0.754
+    },
+    {
+     "title": "종이컵 쓰면 뇌 신경세포에 악영향? '충격' 연구 결과는...",
+     "media": "키즈맘",
+     "grade": "미분류",
+     "date": "2024-03-06",
+     "url": "https://www.kizmom.com/news/articleView.html?idxno=82325",
+     "score": 0.682
+    },
+    {
+     "title": "\"아직도 종이컵에 음료 드세요?\"..뇌세포에 끼치는 충격적 연구 결과 나...",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2024-03-06",
+     "url": "https://n.news.naver.com/mnews/article/014/0005151730?sid=103",
+     "score": 0.637
+    }
+   ],
+   "review": 4,
+   "n_articles": 11,
+   "n_media": 11,
+   "first": "2024-03-04"
+  },
+  "22390": {
+   "articles": [
+    {
+     "title": "KIT-환경과학원, 선진국형 동물대체시험법 개발 '맞손'",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2024-01-30",
+     "url": "https://n.news.naver.com/mnews/article/003/0012347385?sid=102",
+     "score": 0.7223
+    },
+    {
+     "title": "안전성평가연·환경과학원, 선진국형 동물대체시험법 개발 협력",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-01-30",
+     "url": "https://n.news.naver.com/mnews/article/001/0014476850?sid=102",
+     "score": 0.6726
+    },
+    {
+     "title": "“원숭이·개 실험실 동물희생 줄인다” 동물대체시험 기술 개발 본격추...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-01-30",
+     "url": "https://n.news.naver.com/mnews/article/016/0002259828?sid=105",
+     "score": 0.6679
+    }
+   ],
+   "review": 6,
+   "n_articles": 3,
+   "n_media": 3,
+   "first": "2024-01-30"
+  },
+  "22389": {
+   "articles": [
+    {
+     "title": "KIT, 환경유해인자 흡입 뇌질환 연구 국제심포지엄 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-01-23",
+     "url": "https://n.news.naver.com/mnews/article/030/0003175422?sid=102",
+     "score": 0.7754
+    },
+    {
+     "title": "KIT·뇌연구원, 환경 유해인자 흡입 뇌질환 국제 심포지엄",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2024-01-23",
+     "url": "https://n.news.naver.com/mnews/article/001/0014463061?sid=102",
+     "score": 0.7332
+    },
+    {
+     "title": "안전성평가연구소, 뇌연구원과 환경성 뇌질환 공동연구 착수",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2024-01-23",
+     "url": "https://n.news.naver.com/mnews/article/016/0002256351?sid=105",
+     "score": 0.7184
+    },
+    {
+     "title": "한국뇌연구원, 23일 유해환경 뇌질환 심포지엄 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2024-01-23",
+     "url": "https://n.news.naver.com/mnews/article/030/0003175431?sid=102",
+     "score": 0.7158
+    },
+    {
+     "title": "한국뇌연구원, 유해환경 뇌질환 심포지엄 개최",
+     "media": "경북신문",
+     "grade": "미분류",
+     "date": "2024-01-23",
+     "url": "http://www.kbsm.net/news/view.php?idx=420103",
+     "score": 0.713
+    },
+    {
+     "title": "한국뇌연구원, 안전성평가연구소와 '환경유해인자 흡입에 인한 뇌독성손...",
+     "media": "매일신문",
+     "grade": "미분류",
+     "date": "2024-01-23",
+     "url": "https://n.news.naver.com/mnews/article/088/0000858472?sid=101",
+     "score": 0.6612
+    },
+    {
+     "title": "\"미세먼지, 알츠하이머 등 뇌질환 촉발 가능성\"",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2024-01-23",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=103200",
+     "score": 0.6161
+    },
+    {
+     "title": "뇌연구원-안전성평가硏 심포지엄 성료",
+     "media": "대구신문",
+     "grade": "미분류",
+     "date": "2024-01-24",
+     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=447454",
+     "score": 0.5503
+    }
+   ],
+   "review": 2,
+   "n_articles": 8,
+   "n_media": 7,
+   "first": "2024-01-23"
+  },
+  "22324": {
+   "articles": [
+    {
+     "title": "임신부가 꼭 피해야 할 화학물질은?…태아 뇌 발달과 행동장애까지 유발",
+     "media": "디지털타임스",
+     "grade": "전문지",
+     "date": "2023-12-11",
+     "url": "https://n.news.naver.com/mnews/article/029/0002842461?sid=105",
+     "score": 0.7989
+    },
+    {
+     "title": "안전성평가연구소 \"임신 중 프탈레이트 노출, 태아 뇌 발달 장애 유발\"",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-12-11",
+     "url": "https://n.news.naver.com/mnews/article/421/0007228048?sid=102",
+     "score": 0.7922
+    },
+    {
+     "title": "임신 중 프탈레이트가 태아에 미치는 영향은?",
+     "media": "키즈맘",
+     "grade": "미분류",
+     "date": "2023-12-11",
+     "url": "https://www.kizmom.com/news/articleView.html?idxno=80564",
+     "score": 0.724
+    },
+    {
+     "title": "임신 중 화학첨가제 '프탈레이트' 노출, 태아 뇌 발달 장애 유발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-12-11",
+     "url": "https://n.news.naver.com/mnews/article/001/0014383638?sid=102",
+     "score": 0.5788
+    },
+    {
+     "title": "\"임신 중 프탈레이트 노출, 태아 뇌 발달 장애 유발\"",
+     "media": "YTN 사이언스",
+     "grade": "미분류",
+     "date": "2023-12-12",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&hcd=&key=202312121705469852",
+     "score": 0.7042
+    }
+   ],
+   "review": 7,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2023-12-11"
+  },
+  "22322": {
+   "articles": [
+    {
+     "title": "KIT 연구성과, '올해의 산업부 대표성과 10선' 선정",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-12-07",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=317715",
+     "score": 0.9913
+    },
+    {
+     "title": "KIT·서울대 공동연구 '배양육 생산기술' 산업부 대표성과 10선 선정",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-12-07",
+     "url": "https://n.news.naver.com/mnews/article/030/0003163750?sid=102",
+     "score": 0.9
+    },
+    {
+     "title": "미래 식량위기 해결사 ‘배양육’ 기술, 산업부 대표 R&D성과 선정",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-12-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002235540?sid=105",
+     "score": 0.8801
+    },
+    {
+     "title": "KIT, 배양육 생산기술로 '산업부 대표 성과 10선' 선정",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2023-12-07",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=746995",
+     "score": 0.775
+    }
+   ],
+   "review": 7,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2023-12-07"
+  },
+  "22312": {
+   "articles": [
+    {
+     "title": "미세플라스틱이 토양 생태계와 질소 순환 교란한다",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-11-16",
+     "url": "https://n.news.naver.com/mnews/article/001/0014334848?sid=102",
+     "score": 0.6965
+    },
+    {
+     "title": "토양 속 '미세플라스틱', 질소 순환 교란시킨다",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2023-11-16",
+     "url": "https://n.news.naver.com/mnews/article/584/0000024957?sid=105",
+     "score": 0.6794
+    },
+    {
+     "title": "미세플라스틱이 토양 생태계와 질소 순환 교란한다",
+     "media": "SBS",
+     "grade": "인터넷",
+     "date": "2023-11-16",
+     "url": "https://n.news.naver.com/mnews/article/055/0001106369?sid=102",
+     "score": 0.6781
+    },
+    {
+     "title": "미세플라스틱, 토양 생태계와 질소순환 교란 '확인'",
+     "media": "뉴스;트리(주)",
+     "grade": "미분류",
+     "date": "2023-11-16",
+     "url": "https://www.newstree.kr/newsView/ntr202311160011",
+     "score": 0.5885
+    }
+   ],
+   "review": 4,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2023-11-16"
+  },
+  "22308": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 독일연방위해평가원과 국제협력 연구 본격화",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-11-13",
+     "url": "https://n.news.naver.com/mnews/article/421/0007172674?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "KIT ‘차세대 독성기술’ 공동연구 추진",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-11-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002224415?sid=105",
+     "score": 0.78
+    }
+   ],
+   "review": 1,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2023-11-13"
+  },
+  "22295": {
+   "articles": [],
+   "review": 5,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22293": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, '2023 KIT Annual 컨퍼런스' 진행",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2023-11-01",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=741205",
+     "score": 0.7
+    },
+    {
+     "title": "'초소형 동물모델' 활용한 대체독성연구…안전성평가연구소 컨퍼런스",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-11-01",
+     "url": "https://n.news.naver.com/mnews/article/421/0007147575?sid=102",
+     "score": 0.7
+    }
+   ],
+   "review": 1,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2023-11-01"
+  },
+  "22287": {
+   "articles": [
+    {
+     "title": "안전성평가연, 중·고생 대상 '미래 기술 아이디어' 공모전",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-10-30",
+     "url": "https://n.news.naver.com/mnews/article/001/0014297173?sid=102",
+     "score": 0.8
+    },
+    {
+     "title": "청소년 참여 KIT 미래 기술 공모전... 11월 30일까지",
+     "media": "cpbc.co.kr",
+     "grade": "미분류",
+     "date": "2023-10-30",
+     "url": "https://news.cpbc.co.kr/article/1112694?division=NAVER",
+     "score": 0.6667
+    },
+    {
+     "title": "KIT, 청소년 미래 기술 공모전 개최",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-10-30",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=313015",
+     "score": 0.6667
+    },
+    {
+     "title": "KIT '안전한 미래기술, 아이디어 구해요'",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2023-10-30",
+     "url": "https://n.news.naver.com/mnews/article/003/0012176805?sid=102",
+     "score": 0.5686
+    }
+   ],
+   "review": 0,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2023-10-30"
+  },
+  "22183": {
+   "articles": [
+    {
+     "title": "KIT, 지역 혁신·신성장 동력 창출 '메가 프로젝트' 추진",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-07-06",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=300572",
+     "score": 0.8
+    }
+   ],
+   "review": 2,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2023-07-06"
+  },
+  "22169": {
+   "articles": [
+    {
+     "title": "안전성평가연구소, 유해화학물질 분해 미생물 발견",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-06-27",
+     "url": "https://n.news.naver.com/mnews/article/421/0006890853?sid=102",
+     "score": 0.8069
+    },
+    {
+     "title": "KIT, 유해화학물질 분해하는 미생물 발굴",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-06-27",
+     "url": "https://n.news.naver.com/mnews/article/030/0003111623?sid=102",
+     "score": 0.5996
+    }
+   ],
+   "review": 5,
+   "n_articles": 2,
+   "n_media": 2,
+   "first": "2023-06-27"
+  },
+  "22156": {
+   "articles": [
+    {
+     "title": "국내 연구진, 혈관수술 시간 단축 생체 필름 개발",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-06-20",
+     "url": "https://n.news.naver.com/mnews/article/421/0006876160?sid=102",
+     "score": 0.9465
+    },
+    {
+     "title": "혈관봉합용 '생체 필름' 개발…\"위급한 환자에 효과적\"",
+     "media": "뉴시스",
+     "grade": "인터넷",
+     "date": "2023-06-20",
+     "url": "https://n.news.naver.com/mnews/article/003/0011924379?sid=102",
+     "score": 0.9284
+    },
+    {
+     "title": "'수술 시간 30%↓' 혈관에 부착할 수 있는 생체필름 개발",
+     "media": "헬로디디",
+     "grade": "인터넷",
+     "date": "2023-06-20",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=100886",
+     "score": 0.6548
+    },
+    {
+     "title": "안전성평가연구소, 혈관봉합수술 시간 단축 생체필름 개발",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-06-20",
+     "url": "https://n.news.naver.com/mnews/article/001/0014012650?sid=105",
+     "score": 0.6451
+    }
+   ],
+   "review": 7,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2023-06-20"
+  },
+  "22146": {
+   "articles": [
+    {
+     "title": "KIT, '창의도전형 연구조직' 선정 현판식 개최",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-06-07",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=297268",
+     "score": 0.6434
+    },
+    {
+     "title": "'새로운 독성 연구' 안전성평가연, 창의도전형 연구조직 신설",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-06-07",
+     "url": "https://n.news.naver.com/mnews/article/001/0013987251?sid=102",
+     "score": 0.6237
+    },
+    {
+     "title": "안전성평가硏, ‘창의도전형 연구조직’ 개편…“세계적 독성 연구성과...",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-06-07",
+     "url": "https://n.news.naver.com/mnews/article/016/0002153030?sid=105",
+     "score": 0.5923
+    },
+    {
+     "title": "안전성평가연구소 \"창의도전형 연구조직 꾸려 독성 연구성과 창출\"",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-06-07",
+     "url": "https://n.news.naver.com/mnews/article/421/0006851036?sid=102",
+     "score": 0.5887
+    },
+    {
+     "title": "KIT, '창의도전형 연구조직' 본격 연구 착수",
+     "media": "충남일보",
+     "grade": "미분류",
+     "date": "2023-06-07",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=719258",
+     "score": 0.5622
+    }
+   ],
+   "review": 2,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2023-06-07"
+  },
+  "22103": {
+   "articles": [
+    {
+     "title": "KIT, 새로운 20년 위한 설립 21주년 기념식 개최",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-04-28",
+     "url": "https://n.news.naver.com/mnews/article/030/0003095049?sid=105",
+     "score": 0.7347
+    },
+    {
+     "title": "KIT, 설립 21주년 기념식 개최...\"미래 여는 주역되자\"",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-04-28",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=293219",
+     "score": 0.6926
+    },
+    {
+     "title": "정은주 안전성평가硏 소장 “국가전략기술 핵심연구기관 도약”",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-04-28",
+     "url": "https://n.news.naver.com/mnews/article/016/0002136726?sid=105",
+     "score": 0.6668
+    },
+    {
+     "title": "\"국가전략기술 핵심연구기관, 안전한 미래 여는 주역\"",
+     "media": "정보통신신문",
+     "grade": "미분류",
+     "date": "2023-04-28",
+     "url": "http://www.koit.co.kr/news/articleView.html?idxno=112407",
+     "score": 0.6472
+    }
+   ],
+   "review": 3,
+   "n_articles": 4,
+   "n_media": 4,
+   "first": "2023-04-28"
+  },
+  "22044": {
+   "articles": [
+    {
+     "title": "초미세먼지 속 위험한 중금속, 멜라토닌으로 잡는다",
+     "media": "충청투데이",
+     "grade": "지방지",
+     "date": "2023-04-10",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2175920",
+     "score": 0.7456
+    },
+    {
+     "title": "멜라토닌, 미토콘드리아 항상성 향상…전립선 기능 독성 저감효과 확인",
+     "media": "메디컬투데이",
+     "grade": "미분류",
+     "date": "2023-04-10",
+     "url": "https://mdtoday.co.kr/news/view/1065580785123930",
+     "score": 0.7424
+    },
+    {
+     "title": "“미세먼지 속 카드뮴 전립선에 영향…멜라토닌으로 저감”",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-04-10",
+     "url": "https://n.news.naver.com/mnews/article/421/0006738389?sid=102",
+     "score": 0.6743
+    },
+    {
+     "title": "초미세먼지 속 중금속 멜라토닌으로 잡는다…KIT, 저감 효과 확인",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-04-10",
+     "url": "https://n.news.naver.com/mnews/article/030/0003090022?sid=102",
+     "score": 0.5738
+    },
+    {
+     "title": "1급 발암물질 잡는 불면증 치료제",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-04-11",
+     "url": "https://n.news.naver.com/mnews/article/016/0002128732?sid=105",
+     "score": 0.7148
+    },
+    {
+     "title": "미세먼지, 전립선까지 망가뜨려… ‘이 성분’이 보호막",
+     "media": "헬스조선",
+     "grade": "미분류",
+     "date": "2023-04-11",
+     "url": "https://n.news.naver.com/mnews/article/346/0000059906?sid=103",
+     "score": 0.61
+    }
+   ],
+   "review": 6,
+   "n_articles": 6,
+   "n_media": 6,
+   "first": "2023-04-10"
+  },
+  "22011": {
+   "articles": [
+    {
+     "title": "KIT \"토양 속 나노입자, 식탁 위 농작물로 전이\"",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-03-14",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=288103",
+     "score": 0.8428
+    }
+   ],
+   "review": 3,
+   "n_articles": 1,
+   "n_media": 1,
+   "first": "2023-03-14"
+  },
+  "21967": {
+   "articles": [
+    {
+     "title": "KIT, 올해 우수연구자에 박한진·김혜민 박사 선정",
+     "media": "충청뉴스",
+     "grade": "미분류",
+     "date": "2023-02-14",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=285252",
+     "score": 0.9488
+    },
+    {
+     "title": "안전성평가연, 올해의 우수연구자에 김혜민·박한진 박사",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-02-14",
+     "url": "https://n.news.naver.com/mnews/article/001/0013755858?sid=102",
+     "score": 0.8778
+    },
+    {
+     "title": "KIT, 올해의 우수연구자로 '간 오가노이드 모델' 개발 김혜민·박한진 박...",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-02-14",
+     "url": "https://n.news.naver.com/mnews/article/030/0003078488?sid=102",
+     "score": 0.7936
+    },
+    {
+     "title": "안전성평가硏, 올해의 우수연구자에 ‘김혜민·박한진’ 박사",
+     "media": "헤럴드경제",
+     "grade": "인터넷",
+     "date": "2023-02-14",
+     "url": "https://n.news.naver.com/mnews/article/016/0002103761?sid=105",
+     "score": 0.7798
+    },
+    {
+     "title": "[과학게시판] 화학연, '예뻐지는 화학' 발간 外",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2023-02-15",
+     "url": "https://n.news.naver.com/mnews/article/584/0000021958?sid=105",
+     "score": 0.8358
+    }
+   ],
+   "review": 0,
+   "n_articles": 5,
+   "n_media": 5,
+   "first": "2023-02-14"
+  },
+  "21915": {
+   "articles": [
+    {
+     "title": "[과학]일회용 마스크 주원료 '폴리프로필린', 폐 손상 유발 가능성 있어",
+     "media": "전자신문",
+     "grade": "전문지",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/030/0003074319?sid=101",
+     "score": 0.825
+    },
+    {
+     "title": "[지금은 과학] 일회용 마스크 주원료, 폐 손상 일으킬 수 있다",
+     "media": "아이뉴스24",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/031/0000724204?sid=105",
+     "score": 0.8096
+    },
+    {
+     "title": "버려진 일회용 마스크, 나노 플라스틱 되어 건강 위협한다",
+     "media": "지디넷코리아",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/092/0002280530?sid=105",
+     "score": 0.7498
+    },
+    {
+     "title": "매일 쓴 '일회용 마스크'가 폐 손상 유발?",
+     "media": "코메디닷컴",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/296/0000062537?sid=103",
+     "score": 0.729
+    },
+    {
+     "title": "매일 버리는 일회용 마스크 속 미세플라스틱, 폐손상 유발 확인",
+     "media": "대전일보",
+     "grade": "지방지",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/656/0000040929?sid=101",
+     "score": 0.7288
+    },
+    {
+     "title": "일회용 마스크의 역습…“원료 미세플라스틱, 폐 손상 유발 확인”",
+     "media": "서울신문",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/081/0003334618?sid=102",
+     "score": 0.7286
+    },
+    {
+     "title": "\"일회용 마스크 원료 폴리프로필렌 나노플라스틱, 폐 손상 유발\"",
+     "media": "연합뉴스",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/001/0013717912?sid=102",
+     "score": 0.711
+    },
+    {
+     "title": "\"매일 쓴 일회용 마스크 주원료, 폐 손상 유발\"",
+     "media": "뉴스1",
+     "grade": "인터넷",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/421/0006594080?sid=102",
+     "score": 0.7033
+    },
+    {
+     "title": "버려진 마스크가 나노플라스틱으로… 폐 손상 일으킨다",
+     "media": "파이낸셜뉴스",
+     "grade": "인터넷",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/014/0004959615?sid=105",
+     "score": 0.6999
+    },
+    {
+     "title": "‘버려진 마스크’의 역습…미세플라스틱으로 폐손상 가능성",
+     "media": "매일경제",
+     "grade": "경제지",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/009/0005078931?sid=102",
+     "score": 0.6969
+    },
+    {
+     "title": "버려진 일회용 마스크 주원료…자칫 폐 손상 유발 가능성",
+     "media": "동아일보",
+     "grade": "종합지",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/020/0003475633?sid=103",
+     "score": 0.6964
+    },
+    {
+     "title": "쓰고 버린 마스크의 역습…“나노플라스틱 의한 폐손상 가능성”",
+     "media": "한겨레",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/028/0002624607?sid=102",
+     "score": 0.6838
+    },
+    {
+     "title": "일회용 마스크의 역습…나노플라스틱 성분 폐 손상 유발",
+     "media": "뉴스;트리(주)",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://www.newstree.kr/newsView/ntr202301250010",
+     "score": 0.6835
+    },
+    {
+     "title": "마스크의 ‘역습’… 일회용 PP성분 폐손상 유발",
+     "media": "세계일보",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/022/0003777136?sid=102",
+     "score": 0.6756
+    },
+    {
+     "title": "\"일회용 마스크, 쓰고 잘못 버리면 폐 손상 올 수도\"",
+     "media": "한국일보",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/469/0000719953?sid=101",
+     "score": 0.6745
+    },
+    {
+     "title": "“버린 일회용 마스크, 나노플라스틱 돼 폐 손상 유발”",
+     "media": "국민일보",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/005/0001582192?sid=101",
+     "score": 0.6681
+    },
+    {
+     "title": "쓰고 버린 마스크가 나노플라스틱으로...\"폐 손상 유발\"",
+     "media": "동아사이언스",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/584/0000021664?sid=105",
+     "score": 0.6588
+    },
+    {
+     "title": "마스크 맨날 쓰는데…\"원료 나노플라스틱, 폐 손상 유발\"",
+     "media": "한국경제",
+     "grade": "경제지",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/015/0004802976?sid=103",
+     "score": 0.653
+    },
+    {
+     "title": "코로나 시대 필수품 마스크의 역습, 인체 폐 손상 가능성 확인…“적절...",
+     "media": "idsn.co.kr",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://idsn.co.kr/news/view/1065601094199581",
+     "score": 0.6462
+    },
+    {
+     "title": "\"일회용 마스크 원료 폴리프로필렌 나노플라스틱, 폐 손상 유발\"",
+     "media": "TBS",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "http://tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3488243&seq_800=20480937",
+     "score": 0.6429
+    },
+    {
+     "title": "마스크 주재료인 ‘폴리프로필렌’… 나노플라스틱 형태로 흡입 시 폐 ...",
+     "media": "조선비즈",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/366/0000872035?sid=105",
+     "score": 0.6116
+    },
+    {
+     "title": "일회용 마스크, 폐 손상 유발한다?",
+     "media": "시사저널",
+     "grade": "미분류",
+     "date": "2023-01-25",
+     "url": "https://n.news.naver.com/mnews/article/586/0000051221?sid=102",
+     "score": 0.5625
+    },
+    {
+     "title": "쓰고 버린 마스크 속 나노플라스틱, 폐 손상 유발한다",
+     "media": "중도일보",
+     "grade": "지방지",
+     "date": "2023-01-26",
+     "url": "http://www.joongdo.co.kr/web/view.php?key=20230125010006522",
+     "score": 0.7854
+    },
+    {
+     "title": "마스크 미세플라스틱 유해 논란에 의료전문가 \"현실적으론 불가능\"",
+     "media": "머니투데이",
+     "grade": "인터넷",
+     "date": "2023-01-26",
+     "url": "https://n.news.naver.com/mnews/article/008/0004844122?sid=101",
+     "score": 0.764
+    },
+    {
+     "title": "일회용 마스크 주원료...'폐 손상' 유발할 수 있어",
+     "media": "주간조선",
+     "grade": "미분류",
+     "date": "2023-01-26",
+     "url": "https://n.news.naver.com/mnews/article/053/0000034293?sid=105",
+     "score": 0.7622
+    },
+    {
+     "title": "일회용 마스크 폐손상 유발한다?",
+     "media": "경남일보",
+     "grade": "미분류",
+     "date": "2023-01-26",
+     "url": "http://www.gnnews.co.kr/news/articleView.html?idxno=520419",
+     "score": 0.6915
+    },
+    {
+     "title": "“마스크 원료, 동물실험에서 ‘독성’ 확인”",
+     "media": "농민신문",
+     "grade": "미분류",
+     "date": "2023-01-26",
+     "url": "https://n.news.naver.com/mnews/article/662/0000013373?sid=103",
+     "score": 0.6567
+    },
+    {
+     "title": "미세먼지·자외선 때문에라도 마스크 해제 NO? \"폐손상 유발 성분\"",
+     "media": "에너지경제신문",
+     "grade": "미분류",
+     "date": "2023-01-26",
+     "url": "https://www.ekn.kr/web/view.php?key=20230126010005559",
+     "score": 0.6445
+    },
+    {
+     "title": "일회용 마스크 주원료가 ‘폐 손상’ 유발할 수 있다",
+     "media": "헬스조선",
+     "grade": "미분류",
+     "date": "2023-01-27",
+     "url": "https://n.news.naver.com/mnews/article/346/0000057704?sid=103",
+     "score": 0.775
+    },
+    {
+     "title": "‘마스크’가 폐 손상 원인?[플라스틱 넷제로]",
+     "media": "이데일리",
+     "grade": "인터넷",
+     "date": "2023-01-29",
+     "url": "https://n.news.naver.com/mnews/article/018/0005413760?sid=102",
+     "score": 0.653
+    }
+   ],
+   "review": 8,
+   "n_articles": 30,
+   "n_media": 30,
+   "first": "2023-01-25"
+  },
+  "22787": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22493": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22472": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22452": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22426": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22263": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  },
+  "22262": {
+   "articles": [],
+   "review": 0,
+   "n_articles": 0,
+   "n_media": 0,
+   "first": null
+  }
+ }
+}

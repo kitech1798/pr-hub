@@ -1,0 +1,11 @@
+# 독성연 허브 전용 — 엔트리 파일 옆 설정이 저장소 루트(KITECH 허브 다크 테마)보다 우선한다(Community Cloud 문서).
+[theme]
+base = "light"
+primaryColor = "#4A3D86"
+backgroundColor = "#F7F5F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C1830"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
