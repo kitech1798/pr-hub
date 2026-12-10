@@ -39,7 +39,8 @@ html,body,[class*="st-"],.stApp,button,input,textarea,select{{font-family:'Prete
 .block-container{{max-width:1180px;padding:20px 28px 64px !important;}}
 [data-testid="stHeader"]{{background:transparent;height:0;}}
 #MainMenu,footer,[data-testid="stToolbar"]{{visibility:hidden;}}
-p,li,span,div{{word-break:keep-all;overflow-wrap:anywhere;}}
+/* Streamlit 기본 CSS(p{{word-break:break-word}})가 더 구체적이라 !important로 한글 어절 단위 줄바꿈을 강제 */
+.stApp :is(p,li,span,div,h1,h2,h3){{word-break:keep-all !important;overflow-wrap:anywhere;}}
 a{{color:inherit;}}
 mark{{background:rgba(243,146,0,.22);color:inherit;padding:0 2px;border-radius:3px;}}
 :focus-visible{{outline:3px solid var(--react) !important;outline-offset:2px;border-radius:6px;}}
