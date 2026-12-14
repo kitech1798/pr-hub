@@ -3,7 +3,7 @@
     "month": "2026-10",
     "file": "monthly_report_2026-10.html",
     "in_progress": false,
-    "basis": "2026-12-07",
+    "basis": "2026-12-14",
     "good": 4,
     "bad": 4
   },
@@ -11,7 +11,7 @@
     "month": "2026-11",
     "file": "monthly_report_2026-11.html",
     "in_progress": false,
-    "basis": "2026-12-07",
+    "basis": "2026-12-14",
     "good": 2,
     "bad": 3
   },
@@ -19,8 +19,8 @@
     "month": "2026-12",
     "file": "monthly_report_2026-12.html",
     "in_progress": true,
-    "basis": "2026-12-07",
-    "good": 2,
+    "basis": "2026-12-14",
+    "good": 3,
     "bad": 0
   }
 ]
