@@ -1,0 +1,11 @@
+# 에기연 허브 전용 — 엔트리 파일 옆 설정이 저장소 루트(KITECH 허브 다크 테마)보다 우선한다(Community Cloud 문서).
+[theme]
+base = "light"
+primaryColor = "#1D2857"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#141A33"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
