@@ -3,23 +3,23 @@
     "month": "2026-10",
     "file": "monthly_report_2026-10.html",
     "in_progress": false,
-    "basis": "2026-12-14",
+    "basis": "2026-12-17",
     "good": 4,
-    "bad": 4
+    "bad": 5
   },
   {
     "month": "2026-11",
     "file": "monthly_report_2026-11.html",
     "in_progress": false,
-    "basis": "2026-12-14",
+    "basis": "2026-12-17",
     "good": 2,
-    "bad": 3
+    "bad": 2
   },
   {
     "month": "2026-12",
     "file": "monthly_report_2026-12.html",
     "in_progress": true,
-    "basis": "2026-12-14",
+    "basis": "2026-12-17",
     "good": 3,
     "bad": 0
   }
