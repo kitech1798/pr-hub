@@ -34,6 +34,7 @@ MEDIA_COLS = ["매체", "등급", "보도한 보도자료 수", "기사 수"]
 FIELD_COLS = ["축", "항목", "보도자료 수", "매체 수 중앙값", "매체 수 평균", "전체 평균 대비", "기사 수 합계"]
 # 공개 저장소로 나가면 안 되는 열 — 성과분석 쪽 내보내기가 바뀌어도 여기서 한 번 더 막는다
 FORBIDDEN_COLS = {"기자", "매체(기자)", "관련 연구자", "연구자", "reporter", "researchers"}
+FIXED_RELEASES = DATA / "고정_보도자료.csv"  # 링크 없이 공개해도 되는 보도자료(홈페이지 누락분) — common.py 참고
 MAX_SHRINK = 0.05  # 채널 건수가 5% 넘게 줄면 막는다
 
 
@@ -43,8 +44,14 @@ def read_csv_text(text: str) -> tuple[list[str], list[dict[str, str]]]:
     return list(reader.fieldnames or []), rows
 
 
+def fixed_release_ids(path: Path = FIXED_RELEASES) -> set[str]:
+    if not path.exists():
+        return set()
+    return {r["id"].strip() for r in read_csv_text(path.read_text(encoding="utf-8-sig"))[1] if (r.get("id") or "").strip()}
+
+
 def validate_perf(rel_text: str, media_text: str, meta: dict, prev_rel_rows: int,
-                  field_text: str | None = None) -> list[str]:
+                  field_text: str | None = None, allowed_no_link: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """문제 목록(비어 있으면 통과)."""
     problems: list[str] = []
     rcols, rrows = read_csv_text(rel_text)
@@ -64,6 +71,9 @@ def validate_perf(rel_text: str, media_text: str, meta: dict, prev_rel_rows: int
     if prev_rel_rows and len(rrows) < prev_rel_rows * (1 - MAX_SHRINK):
         problems.append(f"보도자료 행이 {prev_rel_rows}→{len(rrows)}로 줄었습니다")
     for r in rrows:
+        # 홈페이지 링크가 없는 행은 사람이 고정_보도자료.csv에 적은 id만 통과 — 성과분석 쪽 허용 목록과 이중 잠금
+        if str(r.get("id", "")).strip() in allowed_no_link and not r.get("링크"):
+            continue
         if not str(r.get("링크", "")).startswith("https://www.kitech.re.kr/"):
             problems.append(f"홈페이지 링크가 아닌 행(수기 추가분 유출?): id={r.get('id')}")
             break
@@ -100,7 +110,7 @@ def cmd_import_perf() -> int:
     prev = DATA / PERF_FILES[0]
     prev_rows = len(read_csv_text(prev.read_text(encoding="utf-8-sig"))[1]) if prev.exists() else 0
     field_text = (PERF_SRC / PERF_FILES[3]).read_text(encoding="utf-8-sig")
-    problems = validate_perf(rel_text, media_text, meta, prev_rows, field_text)
+    problems = validate_perf(rel_text, media_text, meta, prev_rows, field_text, fixed_release_ids())
     if problems:
         print("✗ 보도성과 가져오기 막음:\n  " + "\n  ".join(problems))
         return 1

@@ -59,3 +59,17 @@ def test_dataset_shrink_detects_wiped_channel() -> None:
 def test_channel_counts_handles_bom() -> None:
     text = "﻿채널,제목\n보도자료,a\n블로그,b\n블로그,c\n"
     assert g.channel_counts(text) == Counter({"보도자료": 1, "블로그": 2})
+
+
+def test_no_link_row_passes_only_when_fixed() -> None:
+    """홈페이지 누락 보도자료(링크 없음)는 고정_보도자료.csv에 적힌 id만 통과 — 그 밖의 수기분 유출은 여전히 막는다."""
+    no_link = rel_text(1, link="").replace("\n1,", "\n9202603051,", 1)
+    assert any("수기 추가분" in p for p in g.validate_perf(no_link, MEDIA_OK, META_OK, 0))
+    assert g.validate_perf(no_link, MEDIA_OK, META_OK, 0, allowed_no_link={"9202603051"}) == []
+    other = rel_text(1, link="http://evil.example/x").replace("\n1,", "\n9202603051,", 1)
+    assert g.validate_perf(other, MEDIA_OK, META_OK, 0, allowed_no_link={"9202603051"})  # 링크가 있으면 홈페이지여야 함
+
+
+def test_real_fixed_file_lists_the_three_missing_releases() -> None:
+    ids = g.fixed_release_ids()
+    assert {"9202603051", "9202603161", "9202605261", "14426"} <= ids
